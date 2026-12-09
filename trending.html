@@ -99,8 +99,8 @@ header { justify-content:space-between }
 </div></aside>
 <main>
 <header><div><h1 id="projects">待审核项目</h1>
-<p class="page-meta"><span id="count">102 个项目</span></p></div>
-<div class="header-tools"><span>最近观测 <time>2026-12-08</time></span><button type="button" class="save" id="refresh">同步最新数据</button></div>
+<p class="page-meta"><span id="count">114 个项目</span></p></div>
+<div class="header-tools"><span>最近观测 <time>2026-12-09</time></span><button type="button" class="save" id="refresh">同步最新数据</button></div>
 </header>
 <dl class="metrics">
 <div><dt>待审核项目数</dt><dd id="pending-total">0</dd></div>
@@ -111,7 +111,7 @@ header { justify-content:space-between }
 <section aria-labelledby="projects">
 <div class="toolbar"><div class="controls">
 <input type="search" id="search" aria-label="搜索项目" placeholder="搜索仓库、简介或语言">
-<select id="language" aria-label="筛选语言"><option value="">全部语言</option><option>C</option><option>C++</option><option>CSS</option><option>Go</option><option>HTML</option><option>JavaScript</option><option>Kotlin</option><option>Lean</option><option>Objective-C</option><option>Python</option><option>Ruby</option><option>Rust</option><option>Shell</option><option>TypeScript</option></select>
+<select id="language" aria-label="筛选语言"><option value="">全部语言</option><option>C</option><option>C++</option><option>CSS</option><option>Go</option><option>HTML</option><option>Java</option><option>JavaScript</option><option>Kotlin</option><option>Lean</option><option>Objective-C</option><option>Python</option><option>Ruby</option><option>Rust</option><option>Shell</option><option>TypeScript</option></select>
 <select id="sort" aria-label="排序方式">
 <option value="date">最近观测</option>
 <option value="stars">Star 总数</option>
@@ -124,16 +124,627 @@ header { justify-content:space-between }
 <div class="panel"><table><thead><tr><th scope="col">序号</th><th>项目</th><th>语言</th>
 <th>Star 总数</th><th>较昨日净增</th><th>近 7 天净增</th><th>选题</th></tr></thead>
 <tbody>
-<tr data-repo="rindig/icm-architect"
- data-day="1842"
+<tr data-repo="chromedevtools/chrome-devtools-mcp"
+ data-day="530"
  data-month=""
  data-rate=""
- data-stars="9351" data-date="2026-12-08" data-week=""
- data-growth="24.530563324011187"><td class="row-number"></td><td class="project"><a href="https://github.com/RinDig/icm-architect">RinDig/icm-architect</a>
+ data-stars="62441" data-date="2026-12-09" data-week=""
+ data-growth="0.8560675808822342"><td class="row-number"></td><td class="project"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a>
+<small title="面向编程智能体的 Chrome 开发者工具。">面向编程智能体的 Chrome 开发者工具。</small></td>
+<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
+<td class="num"><span class="stars">62,441<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-16：57,335；2026-11-17：57,976；2026-11-18：58,173；2026-11-19：58,245；2026-11-20：58,397；2026-11-21：58,568；2026-11-22：58,709；2026-11-23：58,874；2026-11-24：59,089；2026-11-25：59,247；2026-11-26：59,389；2026-11-27：59,529；2026-11-28：59,644；2026-11-29：59,742；2026-11-30：59,853；2026-12-01：60,047；2026-12-03：60,187；2026-12-04：60,440；2026-12-05：60,662；2026-12-06：61,040；2026-12-07：61,416；2026-12-08：61,911；2026-12-09：62,441"><title>2026-11-16：57,335；2026-11-17：57,976；2026-11-18：58,173；2026-11-19：58,245；2026-11-20：58,397；2026-11-21：58,568；2026-11-22：58,709；2026-11-23：58,874；2026-11-24：59,089；2026-11-25：59,247；2026-11-26：59,389；2026-11-27：59,529；2026-11-28：59,644；2026-11-29：59,742；2026-11-30：59,853；2026-12-01：60,047；2026-12-03：60,187；2026-12-04：60,440；2026-12-05：60,662；2026-12-06：61,040；2026-12-07：61,416；2026-12-08：61,911；2026-12-09：62,441</title><polyline points="4.0,20.0 7.3,18.0 10.5,17.4 13.8,17.1 17.1,16.7 20.4,16.1 23.6,15.7 26.9,15.2 30.2,14.5 33.5,14.0 36.7,13.6 40.0,13.1 43.3,12.8 46.5,12.5 49.8,12.1 53.1,11.5 56.4,11.1 59.6,10.3 62.9,9.6 66.2,8.4 69.5,7.2 72.7,5.7 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+530</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="helm/helm"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="30791" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/helm/helm">helm/helm</a>
+<small title="The Kubernetes Package Manager">The Kubernetes Package Manager</small></td>
+<td><span class="language"><i style="--language:#00ADD8"></i>Go</span></td>
+<td class="num"><span class="stars">30,791<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：30,791"><title>2026-12-09：30,791</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="rindig/icm-architect"
+ data-day="901"
+ data-month=""
+ data-rate=""
+ data-stars="10252" data-date="2026-12-09" data-week=""
+ data-growth="9.635333119452465"><td class="row-number"></td><td class="project"><a href="https://github.com/RinDig/icm-architect">RinDig/icm-architect</a>
 <small title="Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one">Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</small></td>
 <td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">9,351<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-07：7,509；2026-12-08：9,351"><title>2026-12-07：7,509；2026-12-08：9,351</title><polyline points="4.0,20.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+1,842</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td class="num"><span class="stars">10,252<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-07：7,509；2026-12-08：9,351；2026-12-09：10,252"><title>2026-12-07：7,509；2026-12-08：9,351；2026-12-09：10,252</title><polyline points="4.0,20.0 40.0,9.3 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+901</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="ruvnet/ruflo"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="83542" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/ruvnet/ruflo">ruvnet/ruflo</a>
+<small title="🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated">🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated</small></td>
+<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
+<td class="num"><span class="stars">83,542<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：83,542"><title>2026-12-09：83,542</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="prettier/prettier"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="52770" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/prettier/prettier">prettier/prettier</a>
+<small title="Prettier is an opinionated code formatter.">Prettier is an opinionated code formatter.</small></td>
+<td><span class="language"><i style="--language:#f1e05a"></i>JavaScript</span></td>
+<td class="num"><span class="stars">52,770<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：52,770"><title>2026-12-09：52,770</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="fluxcd/flux2"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="8764" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/fluxcd/flux2">fluxcd/flux2</a>
+<small title="Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.">Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.</small></td>
+<td><span class="language"><i style="--language:#00ADD8"></i>Go</span></td>
+<td class="num"><span class="stars">8,764<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：8,764"><title>2026-12-09：8,764</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="rohitg00/ai-engineering-from-scratch"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="82606" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/rohitg00/ai-engineering-from-scratch">rohitg00/ai-engineering-from-scratch</a>
+<small title="Learn AI Engineering! Learn it. Build it. Ship it for others.">Learn AI Engineering! Learn it. Build it. Ship it for others.</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">82,606<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：82,606"><title>2026-12-09：82,606</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="thesysdev/openui"
+ data-day="783"
+ data-month=""
+ data-rate=""
+ data-stars="21788" data-date="2026-12-09" data-week=""
+ data-growth="3.727683884789336"><td class="row-number"></td><td class="project"><a href="https://github.com/thesysdev/openui">thesysdev/openui</a>
+<small title="The Open Standard for Generative UI">The Open Standard for Generative UI</small></td>
+<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
+<td class="num"><span class="stars">21,788<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：16,698；2026-12-05：17,332；2026-12-06：18,360；2026-12-07：19,528；2026-12-08：21,005；2026-12-09：21,788"><title>2026-12-04：16,698；2026-12-05：17,332；2026-12-06：18,360；2026-12-07：19,528；2026-12-08：21,005；2026-12-09：21,788</title><polyline points="4.0,20.0 18.4,18.0 32.8,14.8 47.2,11.1 61.6,6.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+783</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="elastic/elasticsearch"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="79163" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/elastic/elasticsearch">elastic/elasticsearch</a>
+<small title="Free and Open Source, Distributed, RESTful Search Engine">Free and Open Source, Distributed, RESTful Search Engine</small></td>
+<td><span class="language"><i style="--language:#b07219"></i>Java</span></td>
+<td class="num"><span class="stars">79,163<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：79,163"><title>2026-12-09：79,163</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="nodejs/node"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="123786" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/nodejs/node">nodejs/node</a>
+<small title="Node.js JavaScript runtime ✨🐢🚀✨">Node.js JavaScript runtime ✨🐢🚀✨</small></td>
+<td><span class="language"><i style="--language:#f1e05a"></i>JavaScript</span></td>
+<td class="num"><span class="stars">123,786<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：123,786"><title>2026-12-09：123,786</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="magnitudedev/magnitude"
+ data-day="1498"
+ data-month=""
+ data-rate=""
+ data-stars="13707" data-date="2026-12-09" data-week=""
+ data-growth="12.269637152919977"><td class="row-number"></td><td class="project"><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a>
+<small title="Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.">Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</small></td>
+<td><span class="language"><i style="--language:#dea584"></i>Rust</span></td>
+<td class="num"><span class="stars">13,707<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-08：12,209；2026-12-09：13,707"><title>2026-12-08：12,209；2026-12-09：13,707</title><polyline points="4.0,20.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+1,498</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="bittersecurity/decepticon"
+ data-day="589"
+ data-month=""
+ data-rate=""
+ data-stars="9375" data-date="2026-12-09" data-week=""
+ data-growth="6.703847029364899"><td class="row-number"></td><td class="project"><a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a>
+<small title="Autonomous Hacking Agent for Red Team">Autonomous Hacking Agent for Red Team</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">9,375<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-05：7,258；2026-12-07：7,944；2026-12-08：8,786；2026-12-09：9,375"><title>2026-12-05：7,258；2026-12-07：7,944；2026-12-08：8,786；2026-12-09：9,375</title><polyline points="4.0,20.0 28.0,14.8 52.0,8.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+589</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="unslothai/unsloth"
+ data-day="353"
+ data-month=""
+ data-rate=""
+ data-stars="82632" data-date="2026-12-09" data-week=""
+ data-growth="0.4290280630537561"><td class="row-number"></td><td class="project"><a href="https://github.com/unslothai/unsloth">unslothai/unsloth</a>
+<small title="Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.">Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">82,632<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-06：81,279；2026-12-07：81,748；2026-12-08：82,279；2026-12-09：82,632"><title>2026-12-06：81,279；2026-12-07：81,748；2026-12-08：82,279；2026-12-09：82,632</title><polyline points="4.0,20.0 28.0,14.5 52.0,8.2 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+353</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="rancher/rancher"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="26270" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/rancher/rancher">rancher/rancher</a>
+<small title="Complete container management platform">Complete container management platform</small></td>
+<td><span class="language"><i style="--language:#00ADD8"></i>Go</span></td>
+<td class="num"><span class="stars">26,270<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：26,270"><title>2026-12-09：26,270</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="goharbor/harbor"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="30121" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/goharbor/harbor">goharbor/harbor</a>
+<small title="Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.">Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.</small></td>
+<td><span class="language"><i style="--language:#00ADD8"></i>Go</span></td>
+<td class="num"><span class="stars">30,121<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：30,121"><title>2026-12-09：30,121</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="zeux/meshoptimizer"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="9372" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/zeux/meshoptimizer">zeux/meshoptimizer</a>
+<small title="Mesh optimization library that makes meshes smaller and faster to render">Mesh optimization library that makes meshes smaller and faster to render</small></td>
+<td><span class="language"><i style="--language:#f34b7d"></i>C++</span></td>
+<td class="num"><span class="stars">9,372<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：9,372"><title>2026-12-09：9,372</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="jesdga95/basalt"
+ data-day="500"
+ data-month=""
+ data-rate=""
+ data-stars="4760" data-date="2026-12-09" data-week=""
+ data-growth="11.737089201877934"><td class="row-number"></td><td class="project"><a href="https://github.com/jesdga95/basalt">jesdga95/basalt</a>
+<small title="Local inference engine optimized for NVIDIA Blackwell">Local inference engine optimized for NVIDIA Blackwell</small></td>
+<td><span class="language"><i style="--language:#f34b7d"></i>C++</span></td>
+<td class="num"><span class="stars">4,760<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-07：3,529；2026-12-08：4,260；2026-12-09：4,760"><title>2026-12-07：3,529；2026-12-08：4,260；2026-12-09：4,760</title><polyline points="4.0,20.0 40.0,10.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+500</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="prometheus/prometheus"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="68472" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/prometheus/prometheus">prometheus/prometheus</a>
+<small title="The Prometheus monitoring system and time series database.">The Prometheus monitoring system and time series database.</small></td>
+<td><span class="language"><i style="--language:#00ADD8"></i>Go</span></td>
+<td class="num"><span class="stars">68,472<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：68,472"><title>2026-12-09：68,472</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="grafana/loki"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="29591" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/grafana/loki">grafana/loki</a>
+<small title="Like Prometheus, but for logs.">Like Prometheus, but for logs.</small></td>
+<td><span class="language"><i style="--language:#00ADD8"></i>Go</span></td>
+<td class="num"><span class="stars">29,591<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-09：29,591"><title>2026-12-09：29,591</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="jackwener/opencli"
+ data-day="481"
+ data-month=""
+ data-rate=""
+ data-stars="32928" data-date="2026-12-09" data-week=""
+ data-growth="1.4824174808148673"><td class="row-number"></td><td class="project"><a href="https://github.com/jackwener/OpenCLI">jackwener/OpenCLI</a>
+<small title="Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.">Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</small></td>
+<td><span class="language"><i style="--language:#f1e05a"></i>JavaScript</span></td>
+<td class="num"><span class="stars">32,928<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-08：32,447；2026-12-09：32,928"><title>2026-12-08：32,447；2026-12-09：32,928</title><polyline points="4.0,20.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+481</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="andrewyng/openworker"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="22322" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/andrewyng/openworker">andrewyng/openworker</a>
+<small title=""></small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">22,322<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：20,174；2026-12-05：20,485；2026-12-07：21,513；2026-12-09：22,322"><title>2026-12-04：20,174；2026-12-05：20,485；2026-12-07：21,513；2026-12-09：22,322</title><polyline points="4.0,20.0 28.0,17.7 52.0,10.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="voltagent/awesome-design-md"
+ data-day="690"
+ data-month=""
+ data-rate=""
+ data-stars="137752" data-date="2026-12-09" data-week=""
+ data-growth="0.5034218091082867"><td class="row-number"></td><td class="project"><a href="https://github.com/VoltAgent/awesome-design-md">VoltAgent/awesome-design-md</a>
+<small title="A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.">A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</small></td>
+<td><span class="language"><i style="--language:#8b949e"></i>—</span></td>
+<td class="num"><span class="stars">137,752<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：132,403；2026-12-05：133,617；2026-12-06：134,978；2026-12-07：135,985；2026-12-08：137,062；2026-12-09：137,752"><title>2026-12-04：132,403；2026-12-05：133,617；2026-12-06：134,978；2026-12-07：135,985；2026-12-08：137,062；2026-12-09：137,752</title><polyline points="4.0,20.0 18.4,16.4 32.8,12.3 47.2,9.3 61.6,6.1 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+690</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="anthropics/formal-math"
+ data-day="82"
+ data-month=""
+ data-rate=""
+ data-stars="2337" data-date="2026-12-09" data-week=""
+ data-growth="3.6363636363636362"><td class="row-number"></td><td class="project"><a href="https://github.com/anthropics/formal-math">anthropics/formal-math</a>
+<small title=""></small></td>
+<td><span class="language"><i style="--language:#8b949e"></i>Lean</span></td>
+<td class="num"><span class="stars">2,337<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：1,843；2026-12-05：1,943；2026-12-06：2,042；2026-12-07：2,150；2026-12-08：2,255；2026-12-09：2,337"><title>2026-12-04：1,843；2026-12-05：1,943；2026-12-06：2,042；2026-12-07：2,150；2026-12-08：2,255；2026-12-09：2,337</title><polyline points="4.0,20.0 18.4,16.8 32.8,13.6 47.2,10.1 61.6,6.7 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+82</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="p-e-w/heretic"
+ data-day="159"
+ data-month=""
+ data-rate=""
+ data-stars="46483" data-date="2026-12-09" data-week=""
+ data-growth="0.34323460841032727"><td class="row-number"></td><td class="project"><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a>
+<small title="Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more">Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">46,483<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：45,380；2026-12-05：45,535；2026-12-06：45,738；2026-12-07：46,090；2026-12-08：46,324；2026-12-09：46,483"><title>2026-12-04：45,380；2026-12-05：45,535；2026-12-06：45,738；2026-12-07：46,090；2026-12-08：46,324；2026-12-09：46,483</title><polyline points="4.0,20.0 18.4,17.8 32.8,14.8 47.2,9.7 61.6,6.3 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+159</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="stablyai/orca"
+ data-day="2966"
+ data-month=""
+ data-rate=""
+ data-stars="167639" data-date="2026-12-09" data-week=""
+ data-growth="1.8011453000795516"><td class="row-number"></td><td class="project"><a href="https://github.com/stablyai/orca">stablyai/orca</a>
+<small title="Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.">Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</small></td>
+<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
+<td class="num"><span class="stars">167,639<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：155,532；2026-12-05：156,739；2026-12-06：158,517；2026-12-07：160,901；2026-12-08：164,673；2026-12-09：167,639"><title>2026-12-04：155,532；2026-12-05：156,739；2026-12-06：158,517；2026-12-07：160,901；2026-12-08：164,673；2026-12-09：167,639</title><polyline points="4.0,20.0 18.4,18.4 32.8,16.1 47.2,12.9 61.6,7.9 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+2,966</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="bitcoin/bitcoin"
+ data-day="84"
+ data-month=""
+ data-rate=""
+ data-stars="92235" data-date="2026-12-09" data-week=""
+ data-growth="0.0911547351629391"><td class="row-number"></td><td class="project"><a href="https://github.com/bitcoin/bitcoin">bitcoin/bitcoin</a>
+<small title="Bitcoin Core integration/staging tree">Bitcoin Core integration/staging tree</small></td>
+<td><span class="language"><i style="--language:#f34b7d"></i>C++</span></td>
+<td class="num"><span class="stars">92,235<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：90,864；2026-12-05：91,081；2026-12-06：91,337；2026-12-07：91,787；2026-12-08：92,151；2026-12-09：92,235"><title>2026-12-04：90,864；2026-12-05：91,081；2026-12-06：91,337；2026-12-07：91,787；2026-12-08：92,151；2026-12-09：92,235</title><polyline points="4.0,20.0 18.4,17.5 32.8,14.5 47.2,9.2 61.6,5.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+84</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="jundot/omlx"
+ data-day="126"
+ data-month=""
+ data-rate=""
+ data-stars="25201" data-date="2026-12-09" data-week=""
+ data-growth="0.5024925224327019"><td class="row-number"></td><td class="project"><a href="https://github.com/jundot/omlx">jundot/omlx</a>
+<small title="LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar">LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">25,201<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-06：24,520；2026-12-07：24,809；2026-12-08：25,075；2026-12-09：25,201"><title>2026-12-06：24,520；2026-12-07：24,809；2026-12-08：25,075；2026-12-09：25,201</title><polyline points="4.0,20.0 28.0,13.2 52.0,7.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+126</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="mvanhorn/last30days-skill"
+ data-day="439"
+ data-month=""
+ data-rate=""
+ data-stars="82541" data-date="2026-12-09" data-week=""
+ data-growth="0.5347007381062581"><td class="row-number"></td><td class="project"><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a>
+<small title="The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.">The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">82,541<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：68,704；2026-11-18：69,716；2026-11-19：70,166；2026-11-20：70,904；2026-11-21：71,515；2026-11-22：72,054；2026-11-23：72,848；2026-11-24：73,645；2026-11-25：74,432；2026-11-26：75,242；2026-11-27：75,897；2026-11-28：76,437；2026-11-29：76,923；2026-11-30：77,617；2026-12-01：78,597；2026-12-03：79,429；2026-12-04：80,503；2026-12-05：80,746；2026-12-06：81,107；2026-12-07：81,531；2026-12-08：82,102；2026-12-09：82,541"><title>2026-11-17：68,704；2026-11-18：69,716；2026-11-19：70,166；2026-11-20：70,904；2026-11-21：71,515；2026-11-22：72,054；2026-11-23：72,848；2026-11-24：73,645；2026-11-25：74,432；2026-11-26：75,242；2026-11-27：75,897；2026-11-28：76,437；2026-11-29：76,923；2026-11-30：77,617；2026-12-01：78,597；2026-12-03：79,429；2026-12-04：80,503；2026-12-05：80,746；2026-12-06：81,107；2026-12-07：81,531；2026-12-08：82,102；2026-12-09：82,541</title><polyline points="4.0,20.0 7.4,18.8 10.9,18.3 14.3,17.5 17.7,16.7 21.1,16.1 24.6,15.2 28.0,14.3 31.4,13.4 34.9,12.4 38.3,11.7 41.7,11.1 45.1,10.5 48.6,9.7 52.0,8.6 55.4,7.6 58.9,6.4 62.3,6.1 65.7,5.7 69.1,5.2 72.6,4.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+439</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="kunkundi/crossdesk"
+ data-day="316"
+ data-month=""
+ data-rate=""
+ data-stars="12893" data-date="2026-12-09" data-week=""
+ data-growth="2.5125228591874054"><td class="row-number"></td><td class="project"><a href="https://github.com/kunkundi/crossdesk">kunkundi/crossdesk</a>
+<small title="A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。">A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。</small></td>
+<td><span class="language"><i style="--language:#f34b7d"></i>C++</span></td>
+<td class="num"><span class="stars">12,893<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-07：12,128；2026-12-08：12,577；2026-12-09：12,893"><title>2026-12-07：12,128；2026-12-08：12,577；2026-12-09：12,893</title><polyline points="4.0,20.0 40.0,10.6 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+316</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="zhouxiaoka/autoclip"
+ data-day="325"
+ data-month=""
+ data-rate=""
+ data-stars="23478" data-date="2026-12-09" data-week=""
+ data-growth="1.403705783267827"><td class="row-number"></td><td class="project"><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a>
+<small title="AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。">AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">23,478<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-20：11,424；2026-11-21：12,283；2026-11-22：12,921；2026-11-23：13,613；2026-11-24：14,739；2026-11-25：15,571；2026-11-26：16,345；2026-11-27：17,108；2026-11-28：17,673；2026-11-29：18,197；2026-11-30：18,813；2026-12-01：19,905；2026-12-03：20,865；2026-12-04：21,928；2026-12-05：22,138；2026-12-06：22,392；2026-12-07：22,746；2026-12-08：23,153；2026-12-09：23,478"><title>2026-11-20：11,424；2026-11-21：12,283；2026-11-22：12,921；2026-11-23：13,613；2026-11-24：14,739；2026-11-25：15,571；2026-11-26：16,345；2026-11-27：17,108；2026-11-28：17,673；2026-11-29：18,197；2026-11-30：18,813；2026-12-01：19,905；2026-12-03：20,865；2026-12-04：21,928；2026-12-05：22,138；2026-12-06：22,392；2026-12-07：22,746；2026-12-08：23,153；2026-12-09：23,478</title><polyline points="4.0,20.0 8.0,18.9 12.0,18.0 16.0,17.1 20.0,15.6 24.0,14.5 28.0,13.5 32.0,12.5 36.0,11.7 40.0,11.0 44.0,10.2 48.0,8.7 52.0,7.5 56.0,6.1 60.0,5.8 64.0,5.4 68.0,5.0 72.0,4.4 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+325</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="cursor/plugins"
+ data-day="232"
+ data-month=""
+ data-rate=""
+ data-stars="22630" data-date="2026-12-09" data-week=""
+ data-growth="1.0358067684614698"><td class="row-number"></td><td class="project"><a href="https://github.com/cursor/plugins">cursor/plugins</a>
+<small title="Cursor plugin specification and official plugins">Cursor plugin specification and official plugins</small></td>
+<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
+<td class="num"><span class="stars">22,630<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：16,787；2026-11-18：17,097；2026-11-19：17,285；2026-11-20：17,601；2026-11-21：17,883；2026-11-22：18,132；2026-11-23：18,504；2026-11-24：18,910；2026-11-25：19,303；2026-11-26：19,590；2026-11-27：19,830；2026-11-28：20,044；2026-11-29：20,219；2026-11-30：20,425；2026-12-01：20,735；2026-12-03：21,026；2026-12-04：21,514；2026-12-05：21,695；2026-12-06：21,938；2026-12-07：22,159；2026-12-08：22,398；2026-12-09：22,630"><title>2026-11-17：16,787；2026-11-18：17,097；2026-11-19：17,285；2026-11-20：17,601；2026-11-21：17,883；2026-11-22：18,132；2026-11-23：18,504；2026-11-24：18,910；2026-11-25：19,303；2026-11-26：19,590；2026-11-27：19,830；2026-11-28：20,044；2026-11-29：20,219；2026-11-30：20,425；2026-12-01：20,735；2026-12-03：21,026；2026-12-04：21,514；2026-12-05：21,695；2026-12-06：21,938；2026-12-07：22,159；2026-12-08：22,398；2026-12-09：22,630</title><polyline points="4.0,20.0 7.4,19.2 10.9,18.6 14.3,17.8 17.7,17.0 21.1,16.3 24.6,15.3 28.0,14.2 31.4,13.1 34.9,12.3 38.3,11.7 41.7,11.1 45.1,10.6 48.6,10.0 52.0,9.2 55.4,8.4 58.9,7.1 62.3,6.6 65.7,5.9 69.1,5.3 72.6,4.6 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+232</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="cathrynlavery/diagram-design"
+ data-day="374"
+ data-month=""
+ data-rate=""
+ data-stars="80927" data-date="2026-12-09" data-week=""
+ data-growth="0.4642905912877236"><td class="row-number"></td><td class="project"><a href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a>
+<small title="Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.">Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.</small></td>
+<td><span class="language"><i style="--language:#e34c26"></i>HTML</span></td>
+<td class="num"><span class="stars">80,927<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-20：68,751；2026-11-21：69,356；2026-11-22：69,842；2026-11-23：70,400；2026-11-24：71,199；2026-11-25：72,251；2026-11-26：73,221；2026-11-27：73,997；2026-11-28：74,524；2026-11-29：75,005；2026-11-30：75,618；2026-12-01：76,748；2026-12-03：77,735；2026-12-04：78,944；2026-12-05：79,233；2026-12-06：79,604；2026-12-07：79,998；2026-12-08：80,553；2026-12-09：80,927"><title>2026-11-20：68,751；2026-11-21：69,356；2026-11-22：69,842；2026-11-23：70,400；2026-11-24：71,199；2026-11-25：72,251；2026-11-26：73,221；2026-11-27：73,997；2026-11-28：74,524；2026-11-29：75,005；2026-11-30：75,618；2026-12-01：76,748；2026-12-03：77,735；2026-12-04：78,944；2026-12-05：79,233；2026-12-06：79,604；2026-12-07：79,998；2026-12-08：80,553；2026-12-09：80,927</title><polyline points="4.0,20.0 8.0,19.2 12.0,18.6 16.0,17.8 20.0,16.8 24.0,15.4 28.0,14.1 32.0,13.1 36.0,12.4 40.0,11.8 44.0,11.0 48.0,9.5 52.0,8.2 56.0,6.6 60.0,6.2 64.0,5.7 68.0,5.2 72.0,4.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+374</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="infisical/infisical"
+ data-day="204"
+ data-month=""
+ data-rate=""
+ data-stars="33428" data-date="2026-12-09" data-week=""
+ data-growth="0.6140139658078497"><td class="row-number"></td><td class="project"><a href="https://github.com/Infisical/infisical">Infisical/infisical</a>
+<small title="Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.">Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</small></td>
+<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
+<td class="num"><span class="stars">33,428<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：31,081；2026-12-05：31,443；2026-12-06：32,046；2026-12-07：32,669；2026-12-08：33,224；2026-12-09：33,428"><title>2026-12-04：31,081；2026-12-05：31,443；2026-12-06：32,046；2026-12-07：32,669；2026-12-08：33,224；2026-12-09：33,428</title><polyline points="4.0,20.0 18.4,17.5 32.8,13.4 47.2,9.2 61.6,5.4 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+204</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="elementalsouls/claude-bughunter"
+ data-day="337"
+ data-month=""
+ data-rate=""
+ data-stars="36834" data-date="2026-12-09" data-week=""
+ data-growth="0.9233635641285585"><td class="row-number"></td><td class="project"><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a>
+<small title="A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.">A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">36,834<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-16：6,924；2026-11-17：8,482；2026-11-18：10,768；2026-11-20：12,750；2026-11-21：14,493；2026-11-22：16,203；2026-11-23：18,085；2026-11-24：20,207；2026-11-25：21,752；2026-11-26：23,270；2026-11-27：24,876；2026-11-28：26,295；2026-11-29：27,464；2026-11-30：28,825；2026-12-01：30,907；2026-12-03：32,860；2026-12-04：35,024；2026-12-05：35,372；2026-12-07：35,977；2026-12-08：36,497；2026-12-09：36,834"><title>2026-11-16：6,924；2026-11-17：8,482；2026-11-18：10,768；2026-11-20：12,750；2026-11-21：14,493；2026-11-22：16,203；2026-11-23：18,085；2026-11-24：20,207；2026-11-25：21,752；2026-11-26：23,270；2026-11-27：24,876；2026-11-28：26,295；2026-11-29：27,464；2026-11-30：28,825；2026-12-01：30,907；2026-12-03：32,860；2026-12-04：35,024；2026-12-05：35,372；2026-12-07：35,977；2026-12-08：36,497；2026-12-09：36,834</title><polyline points="4.0,20.0 7.6,19.2 11.2,17.9 14.8,16.9 18.4,16.0 22.0,15.0 25.6,14.0 29.2,12.9 32.8,12.1 36.4,11.3 40.0,10.4 43.6,9.6 47.2,9.0 50.8,8.3 54.4,7.2 58.0,6.1 61.6,5.0 65.2,4.8 68.8,4.5 72.4,4.2 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+337</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="google-labs-code/stitch-skills"
+ data-day="211"
+ data-month=""
+ data-rate=""
+ data-stars="17466" data-date="2026-12-09" data-week=""
+ data-growth="1.222833961170675"><td class="row-number"></td><td class="project"><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a>
+<small title="配合 Stitch MCP 服务器使用的智能体技能库。技能遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code 和 Cursor 等编程助手。">配合 Stitch MCP 服务器使用的智能体技能库。技能遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code 和 Cursor 等编程助手。</small></td>
+<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
+<td class="num"><span class="stars">17,466<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-16：9,527；2026-11-17：9,963；2026-11-18：10,311；2026-11-19：10,456；2026-11-20：10,773；2026-11-21：11,093；2026-11-22：11,484；2026-11-23：11,979；2026-11-24：12,423；2026-11-25：12,739；2026-11-26：13,042；2026-11-27：13,347；2026-11-28：13,637；2026-11-29：13,945；2026-11-30：14,419；2026-12-01：15,069；2026-12-03：15,613；2026-12-04：16,357；2026-12-05：16,519；2026-12-06：16,754；2026-12-07：17,006；2026-12-08：17,255；2026-12-09：17,466"><title>2026-11-16：9,527；2026-11-17：9,963；2026-11-18：10,311；2026-11-19：10,456；2026-11-20：10,773；2026-11-21：11,093；2026-11-22：11,484；2026-11-23：11,979；2026-11-24：12,423；2026-11-25：12,739；2026-11-26：13,042；2026-11-27：13,347；2026-11-28：13,637；2026-11-29：13,945；2026-11-30：14,419；2026-12-01：15,069；2026-12-03：15,613；2026-12-04：16,357；2026-12-05：16,519；2026-12-06：16,754；2026-12-07：17,006；2026-12-08：17,255；2026-12-09：17,466</title><polyline points="4.0,20.0 7.3,19.1 10.5,18.4 13.8,18.1 17.1,17.5 20.4,16.8 23.6,16.1 26.9,15.1 30.2,14.2 33.5,13.5 36.7,12.9 40.0,12.3 43.3,11.7 46.5,11.1 49.8,10.1 53.1,8.8 56.4,7.7 59.6,6.2 62.9,5.9 66.2,5.4 69.5,4.9 72.7,4.4 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+211</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="backnotprop/plannotator"
+ data-day="91"
+ data-month=""
+ data-rate=""
+ data-stars="17000" data-date="2026-12-09" data-week=""
+ data-growth="0.5381749364243894"><td class="row-number"></td><td class="project"><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a>
+<small title="用于管理和跟进智能体工作的协作空间。支持梳理需求、制定计划、批注、审查代码和团队共享，并可一键把反馈发给智能体。">用于管理和跟进智能体工作的协作空间。支持梳理需求、制定计划、批注、审查代码和团队共享，并可一键把反馈发给智能体。</small></td>
+<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
+<td class="num"><span class="stars">17,000<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-16：12,151；2026-11-17：12,939；2026-11-18：13,313；2026-11-19：13,491；2026-11-20：13,702；2026-11-21：13,929；2026-11-22：14,189；2026-11-23：14,477；2026-11-24：14,738；2026-11-25：14,935；2026-11-26：15,117；2026-11-27：15,291；2026-11-28：15,446；2026-11-29：15,576；2026-11-30：15,723；2026-12-01：15,979；2026-12-03：16,176；2026-12-04：16,449；2026-12-05：16,516；2026-12-06：16,625；2026-12-07：16,748；2026-12-08：16,909；2026-12-09：17,000"><title>2026-11-16：12,151；2026-11-17：12,939；2026-11-18：13,313；2026-11-19：13,491；2026-11-20：13,702；2026-11-21：13,929；2026-11-22：14,189；2026-11-23：14,477；2026-11-24：14,738；2026-11-25：14,935；2026-11-26：15,117；2026-11-27：15,291；2026-11-28：15,446；2026-11-29：15,576；2026-11-30：15,723；2026-12-01：15,979；2026-12-03：16,176；2026-12-04：16,449；2026-12-05：16,516；2026-12-06：16,625；2026-12-07：16,748；2026-12-08：16,909；2026-12-09：17,000</title><polyline points="4.0,20.0 7.3,17.4 10.5,16.2 13.8,15.6 17.1,14.9 20.4,14.1 23.6,13.3 26.9,12.3 30.2,11.5 33.5,10.8 36.7,10.2 40.0,9.6 43.3,9.1 46.5,8.7 49.8,8.2 53.1,7.4 56.4,6.7 59.6,5.8 62.9,5.6 66.2,5.2 69.5,4.8 72.7,4.3 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+91</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="anthropics/skills"
+ data-day="407"
+ data-month=""
+ data-rate=""
+ data-stars="206069" data-date="2026-12-09" data-week=""
+ data-growth="0.197897521175521"><td class="row-number"></td><td class="project"><a href="https://github.com/anthropics/skills">anthropics/skills</a>
+<small title="Public repository for Agent Skills">Public repository for Agent Skills</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">206,069<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：196,516；2026-11-18：197,060；2026-11-19：197,287；2026-11-20：197,760；2026-11-21：198,108；2026-11-22：198,531；2026-11-23：199,078；2026-11-24：199,601；2026-11-25：200,085；2026-11-26：200,624；2026-11-27：201,126；2026-11-28：201,584；2026-11-29：201,994；2026-11-30：202,416；2026-12-01：203,022；2026-12-03：203,581；2026-12-04：204,228；2026-12-05：204,454；2026-12-06：204,818；2026-12-07：205,207；2026-12-08：205,662；2026-12-09：206,069"><title>2026-11-17：196,516；2026-11-18：197,060；2026-11-19：197,287；2026-11-20：197,760；2026-11-21：198,108；2026-11-22：198,531；2026-11-23：199,078；2026-11-24：199,601；2026-11-25：200,085；2026-11-26：200,624；2026-11-27：201,126；2026-11-28：201,584；2026-11-29：201,994；2026-11-30：202,416；2026-12-01：203,022；2026-12-03：203,581；2026-12-04：204,228；2026-12-05：204,454；2026-12-06：204,818；2026-12-07：205,207；2026-12-08：205,662；2026-12-09：206,069</title><polyline points="4.0,20.0 7.4,19.1 10.9,18.7 14.3,17.9 17.7,17.3 21.1,16.6 24.6,15.7 28.0,14.8 31.4,14.0 34.9,13.1 38.3,12.3 41.7,11.5 45.1,10.8 48.6,10.1 52.0,9.1 55.4,8.2 58.9,7.1 62.3,6.7 65.7,6.1 69.1,5.4 72.6,4.7 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+407</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="hkuds/cli-anything"
+ data-day="224"
+ data-month=""
+ data-rate=""
+ data-stars="72073" data-date="2026-12-09" data-week=""
+ data-growth="0.3117649514954975"><td class="row-number"></td><td class="project"><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a>
+<small title="&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/">&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">72,073<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-18：59,444；2026-11-19：59,900；2026-11-20：60,676；2026-11-21：61,473；2026-11-22：62,131；2026-11-23：62,895；2026-11-24：63,998；2026-11-25：65,021；2026-11-26：65,823；2026-11-27：66,501；2026-11-28：67,088；2026-11-29：67,622；2026-11-30：68,319；2026-12-01：69,140；2026-12-03：69,842；2026-12-04：70,822；2026-12-05：71,042；2026-12-06：71,309；2026-12-07：71,535；2026-12-08：71,849；2026-12-09：72,073"><title>2026-11-18：59,444；2026-11-19：59,900；2026-11-20：60,676；2026-11-21：61,473；2026-11-22：62,131；2026-11-23：62,895；2026-11-24：63,998；2026-11-25：65,021；2026-11-26：65,823；2026-11-27：66,501；2026-11-28：67,088；2026-11-29：67,622；2026-11-30：68,319；2026-12-01：69,140；2026-12-03：69,842；2026-12-04：70,822；2026-12-05：71,042；2026-12-06：71,309；2026-12-07：71,535；2026-12-08：71,849；2026-12-09：72,073</title><polyline points="4.0,20.0 7.6,19.4 11.2,18.4 14.8,17.4 18.4,16.6 22.0,15.6 25.6,14.2 29.2,12.9 32.8,11.9 36.4,11.1 40.0,10.3 43.6,9.6 47.2,8.8 50.8,7.7 54.4,6.8 58.0,5.6 61.6,5.3 65.2,5.0 68.8,4.7 72.4,4.3 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+224</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="meta/astryx"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="35643" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/meta/astryx">meta/astryx</a>
+<small title="An open source design system that&#x27;s fully customizable and agent ready">An open source design system that&#x27;s fully customizable and agent ready</small></td>
+<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
+<td class="num"><span class="stars">35,643<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：29,972；2026-11-18：30,478；2026-11-19：30,635；2026-11-20：31,042；2026-11-21：31,403；2026-11-22：31,851；2026-11-23：32,281；2026-11-24：32,669；2026-11-25：32,920；2026-11-26：33,180；2026-11-27：33,393；2026-11-28：33,554；2026-11-29：33,719；2026-11-30：33,920；2026-12-01：34,225；2026-12-03：34,437；2026-12-04：34,716；2026-12-09：35,643"><title>2026-11-17：29,972；2026-11-18：30,478；2026-11-19：30,635；2026-11-20：31,042；2026-11-21：31,403；2026-11-22：31,851；2026-11-23：32,281；2026-11-24：32,669；2026-11-25：32,920；2026-11-26：33,180；2026-11-27：33,393；2026-11-28：33,554；2026-11-29：33,719；2026-11-30：33,920；2026-12-01：34,225；2026-12-03：34,437；2026-12-04：34,716；2026-12-09：35,643</title><polyline points="4.0,20.0 8.2,18.6 12.5,18.1 16.7,17.0 20.9,16.0 25.2,14.7 29.4,13.5 33.6,12.4 37.9,11.7 42.1,10.9 46.4,10.3 50.6,9.9 54.8,9.4 59.1,8.9 63.3,8.0 67.5,7.4 71.8,6.6 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="kajisho5/ffmpeg-skill"
+ data-day="238"
+ data-month=""
+ data-rate=""
+ data-stars="15310" data-date="2026-12-09" data-week=""
+ data-growth="1.5790870488322717"><td class="row-number"></td><td class="project"><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a>
+<small title="Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.">Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">15,310<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-20：8,429；2026-11-21：8,926；2026-11-22：9,326；2026-11-23：9,807；2026-11-24：10,378；2026-11-25：10,779；2026-11-26：11,191；2026-11-27：11,601；2026-11-28：11,975；2026-11-29：12,336；2026-11-30：12,731；2026-12-01：13,237；2026-12-03：13,638；2026-12-04：14,156；2026-12-05：14,311；2026-12-06：14,539；2026-12-07：14,795；2026-12-08：15,072；2026-12-09：15,310"><title>2026-11-20：8,429；2026-11-21：8,926；2026-11-22：9,326；2026-11-23：9,807；2026-11-24：10,378；2026-11-25：10,779；2026-11-26：11,191；2026-11-27：11,601；2026-11-28：11,975；2026-11-29：12,336；2026-11-30：12,731；2026-12-01：13,237；2026-12-03：13,638；2026-12-04：14,156；2026-12-05：14,311；2026-12-06：14,539；2026-12-07：14,795；2026-12-08：15,072；2026-12-09：15,310</title><polyline points="4.0,20.0 8.0,18.8 12.0,17.9 16.0,16.8 20.0,15.5 24.0,14.5 28.0,13.6 32.0,12.6 36.0,11.8 40.0,10.9 44.0,10.0 48.0,8.8 52.0,7.9 56.0,6.7 60.0,6.3 64.0,5.8 68.0,5.2 72.0,4.6 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+238</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="pingdotgg/t3code"
+ data-day="1086"
+ data-month=""
+ data-rate=""
+ data-stars="93887" data-date="2026-12-09" data-week=""
+ data-growth="1.1702460102800616"><td class="row-number"></td><td class="project"><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a>
+<small title="The best way to control Claude Code, Codex and more from any computer or phone">The best way to control Claude Code, Codex and more from any computer or phone</small></td>
+<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
+<td class="num"><span class="stars">93,887<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：63,725；2026-11-18：64,904；2026-11-19：65,406；2026-11-20：66,613；2026-11-21：68,057；2026-11-22：69,701；2026-11-23：72,141；2026-11-24：75,668；2026-11-25：77,999；2026-11-26：79,776；2026-11-27：81,183；2026-11-28：82,336；2026-11-29：83,078；2026-11-30：84,125；2026-12-01：85,639；2026-12-03：87,161；2026-12-04：89,015；2026-12-05：89,608；2026-12-06：90,409；2026-12-07：91,383；2026-12-08：92,801；2026-12-09：93,887"><title>2026-11-17：63,725；2026-11-18：64,904；2026-11-19：65,406；2026-11-20：66,613；2026-11-21：68,057；2026-11-22：69,701；2026-11-23：72,141；2026-11-24：75,668；2026-11-25：77,999；2026-11-26：79,776；2026-11-27：81,183；2026-11-28：82,336；2026-11-29：83,078；2026-11-30：84,125；2026-12-01：85,639；2026-12-03：87,161；2026-12-04：89,015；2026-12-05：89,608；2026-12-06：90,409；2026-12-07：91,383；2026-12-08：92,801；2026-12-09：93,887</title><polyline points="4.0,20.0 7.4,19.4 10.9,19.1 14.3,18.5 17.7,17.7 21.1,16.8 24.6,15.5 28.0,13.7 31.4,12.4 34.9,11.5 38.3,10.7 41.7,10.1 45.1,9.7 48.6,9.2 52.0,8.4 55.4,7.6 58.9,6.6 62.3,6.3 65.7,5.8 69.1,5.3 72.6,4.6 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+1,086</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="tradermonty/claude-trading-skills"
+ data-day="117"
+ data-month=""
+ data-rate=""
+ data-stars="10334" data-date="2026-12-09" data-week=""
+ data-growth="1.1451502397964177"><td class="row-number"></td><td class="project"><a href="https://github.com/tradermonty/claude-trading-skills">tradermonty/claude-trading-skills</a>
+<small title="面向股票投资者和交易者的 Claude Code 技能，涵盖市场分析、技术图表、经济日历、股票筛选和交易策略开发。">面向股票投资者和交易者的 Claude Code 技能，涵盖市场分析、技术图表、经济日历、股票筛选和交易策略开发。</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">10,334<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-16：5,907；2026-11-17：6,773；2026-11-18：7,019；2026-11-19：7,101；2026-11-20：7,280；2026-11-21：7,456；2026-11-22：7,644；2026-11-23：7,814；2026-11-24：8,150；2026-11-25：8,333；2026-11-26：8,481；2026-11-27：8,625；2026-11-28：8,752；2026-11-29：8,857；2026-11-30：9,096；2026-12-01：9,299；2026-12-03：9,485；2026-12-04：9,703；2026-12-05：9,797；2026-12-06：9,934；2026-12-07：10,095；2026-12-08：10,217；2026-12-09：10,334"><title>2026-11-16：5,907；2026-11-17：6,773；2026-11-18：7,019；2026-11-19：7,101；2026-11-20：7,280；2026-11-21：7,456；2026-11-22：7,644；2026-11-23：7,814；2026-11-24：8,150；2026-11-25：8,333；2026-11-26：8,481；2026-11-27：8,625；2026-11-28：8,752；2026-11-29：8,857；2026-11-30：9,096；2026-12-01：9,299；2026-12-03：9,485；2026-12-04：9,703；2026-12-05：9,797；2026-12-06：9,934；2026-12-07：10,095；2026-12-08：10,217；2026-12-09：10,334</title><polyline points="4.0,20.0 7.3,16.9 10.5,16.0 13.8,15.7 17.1,15.0 20.4,14.4 23.6,13.7 26.9,13.1 30.2,11.9 33.5,11.2 36.7,10.7 40.0,10.2 43.3,9.7 46.5,9.3 49.8,8.5 53.1,7.7 56.4,7.1 59.6,6.3 62.9,5.9 66.2,5.4 69.5,4.9 72.7,4.4 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+117</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="zhulinsen/daily_stock_analysis"
+ data-day="238"
+ data-month=""
+ data-rate=""
+ data-stars="76970" data-date="2026-12-09" data-week=""
+ data-growth="0.310170463431163"><td class="row-number"></td><td class="project"><a href="https://github.com/ZhuLinsen/daily_stock_analysis">ZhuLinsen/daily_stock_analysis</a>
+<small title="LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.">LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">76,970<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：73,027；2026-11-18：73,293；2026-11-19：73,393；2026-12-04：75,916；2026-12-05：76,005；2026-12-06：76,191；2026-12-07：76,464；2026-12-08：76,732；2026-12-09：76,970"><title>2026-11-17：73,027；2026-11-18：73,293；2026-11-19：73,393；2026-12-04：75,916；2026-12-05：76,005；2026-12-06：76,191；2026-12-07：76,464；2026-12-08：76,732；2026-12-09：76,970</title><polyline points="4.0,20.0 13.0,18.9 22.0,18.5 31.0,8.3 40.0,7.9 49.0,7.2 58.0,6.1 67.0,5.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+238</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="obsidianmd/obsidian-skills"
+ data-day="240"
+ data-month=""
+ data-rate=""
+ data-stars="57485" data-date="2026-12-09" data-week=""
+ data-growth="0.4192505895711416"><td class="row-number"></td><td class="project"><a href="https://github.com/obsidianmd/obsidian-skills">obsidianmd/obsidian-skills</a>
+<small title="Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.">Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.</small></td>
+<td><span class="language"><i style="--language:#89e051"></i>Shell</span></td>
+<td class="num"><span class="stars">57,485<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-27：54,083；2026-11-28：54,386；2026-11-29：54,668；2026-11-30：55,106；2026-12-01：55,482；2026-12-03：55,806；2026-12-04：56,074；2026-12-06：56,494；2026-12-07：56,852；2026-12-08：57,245；2026-12-09：57,485"><title>2026-11-27：54,083；2026-11-28：54,386；2026-11-29：54,668；2026-11-30：55,106；2026-12-01：55,482；2026-12-03：55,806；2026-12-04：56,074；2026-12-06：56,494；2026-12-07：56,852；2026-12-08：57,245；2026-12-09：57,485</title><polyline points="4.0,20.0 11.2,18.6 18.4,17.2 25.6,15.2 32.8,13.4 40.0,11.9 47.2,10.6 54.4,8.7 61.6,7.0 68.8,5.1 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+240</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="obra/superpowers"
+ data-day="521"
+ data-month=""
+ data-rate=""
+ data-stars="335164" data-date="2026-12-09" data-week=""
+ data-growth="0.1556883006666806"><td class="row-number"></td><td class="project"><a href="https://github.com/obra/superpowers">obra/superpowers</a>
+<small title="An agentic skills framework &amp; software development methodology that works.">An agentic skills framework &amp; software development methodology that works.</small></td>
+<td><span class="language"><i style="--language:#89e051"></i>Shell</span></td>
+<td class="num"><span class="stars">335,164<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：319,067；2026-11-18：319,808；2026-11-19：321,424；2026-11-20：322,205；2026-11-21：322,932；2026-11-22：323,796；2026-11-23：324,271；2026-11-24：325,321；2026-11-25：325,960；2026-11-26：326,771；2026-11-27：327,632；2026-11-28：328,434；2026-11-29：329,227；2026-11-30：330,018；2026-12-01：331,272；2026-12-03：331,245；2026-12-04：332,578；2026-12-05：332,904；2026-12-06：333,395；2026-12-07：334,021；2026-12-08：334,643；2026-12-09：335,164"><title>2026-11-17：319,067；2026-11-18：319,808；2026-11-19：321,424；2026-11-20：322,205；2026-11-21：322,932；2026-11-22：323,796；2026-11-23：324,271；2026-11-24：325,321；2026-11-25：325,960；2026-11-26：326,771；2026-11-27：327,632；2026-11-28：328,434；2026-11-29：329,227；2026-11-30：330,018；2026-12-01：331,272；2026-12-03：331,245；2026-12-04：332,578；2026-12-05：332,904；2026-12-06：333,395；2026-12-07：334,021；2026-12-08：334,643；2026-12-09：335,164</title><polyline points="4.0,20.0 7.4,19.3 10.9,17.7 14.3,16.9 17.7,16.2 21.1,15.3 24.6,14.8 28.0,13.8 31.4,13.1 34.9,12.3 38.3,11.5 41.7,10.7 45.1,9.9 48.6,9.1 52.0,7.9 55.4,7.9 58.9,6.6 62.3,6.2 65.7,5.8 69.1,5.1 72.6,4.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+521</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="ladybirdbrowser/ladybird"
+ data-day="139"
+ data-month=""
+ data-rate=""
+ data-stars="71118" data-date="2026-12-09" data-week=""
+ data-growth="0.19583257019681877"><td class="row-number"></td><td class="project"><a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a>
+<small title="Truly independent web browser">Truly independent web browser</small></td>
+<td><span class="language"><i style="--language:#dea584"></i>Rust</span></td>
+<td class="num"><span class="stars">71,118<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：70,342；2026-12-05：70,467；2026-12-07：70,799；2026-12-08：70,979；2026-12-09：71,118"><title>2026-12-04：70,342；2026-12-05：70,467；2026-12-07：70,799；2026-12-08：70,979；2026-12-09：71,118</title><polyline points="4.0,20.0 22.0,17.4 40.0,10.6 58.0,6.9 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+139</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="jingyaogong/minimind"
+ data-day="153"
+ data-month=""
+ data-rate=""
+ data-stars="76176" data-date="2026-12-09" data-week=""
+ data-growth="0.20125488339055286"><td class="row-number"></td><td class="project"><a href="https://github.com/jingyaogong/minimind">jingyaogong/minimind</a>
+<small title="🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.">🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</small></td>
+<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
+<td class="num"><span class="stars">76,176<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：65,747；2026-11-18：66,136；2026-11-20：67,051；2026-11-21：67,748；2026-11-22：68,202；2026-11-23：68,833；2026-11-24：69,704；2026-11-25：70,439；2026-11-26：71,143；2026-11-27：71,802；2026-11-28：72,278；2026-11-29：72,610；2026-11-30：73,111；2026-12-01：74,074；2026-12-03：74,739；2026-12-04：75,261；2026-12-08：76,023；2026-12-09：76,176"><title>2026-11-17：65,747；2026-11-18：66,136；2026-11-20：67,051；2026-11-21：67,748；2026-11-22：68,202；2026-11-23：68,833；2026-11-24：69,704；2026-11-25：70,439；2026-11-26：71,143；2026-11-27：71,802；2026-11-28：72,278；2026-11-29：72,610；2026-11-30：73,111；2026-12-01：74,074；2026-12-03：74,739；2026-12-04：75,261；2026-12-08：76,023；2026-12-09：76,176</title><polyline points="4.0,20.0 8.2,19.4 12.5,18.0 16.7,16.9 20.9,16.2 25.2,15.3 29.4,13.9 33.6,12.8 37.9,11.7 42.1,10.7 46.4,10.0 50.6,9.5 54.8,8.7 59.1,7.2 63.3,6.2 67.5,5.4 71.8,4.2 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta positive">+153</span></td><td class="num"><span class="delta neutral">暂无</span></td>
+<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
+<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
+<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
+<tr data-repo="ggml-org/llama.cpp"
+ data-day=""
+ data-month=""
+ data-rate=""
+ data-stars="138377" data-date="2026-12-09" data-week=""
+ data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/ggml-org/llama.cpp">ggml-org/llama.cpp</a>
+<small title="LLM inference in C/C++">LLM inference in C/C++</small></td>
+<td><span class="language"><i style="--language:#f34b7d"></i>C++</span></td>
+<td class="num"><span class="stars">138,377<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-06：137,691；2026-12-09：138,377"><title>2026-12-06：137,691；2026-12-09：138,377</title><polyline points="4.0,20.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
+<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
 <td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
 <button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
 <button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
@@ -147,97 +758,6 @@ header { justify-content:space-between }
 <td><span class="language"><i style="--language:#f34b7d"></i>C++</span></td>
 <td class="num"><span class="stars">56,902<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-06：52,137；2026-12-07：54,420；2026-12-08：56,902"><title>2026-12-06：52,137；2026-12-07：54,420；2026-12-08：56,902</title><polyline points="4.0,20.0 40.0,12.3 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
 <td class="num"><span class="delta positive">+2,482</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="bitcoin/bitcoin"
- data-day="364"
- data-month=""
- data-rate=""
- data-stars="92151" data-date="2026-12-08" data-week=""
- data-growth="0.39657032041574514"><td class="row-number"></td><td class="project"><a href="https://github.com/bitcoin/bitcoin">bitcoin/bitcoin</a>
-<small title="Bitcoin Core integration/staging tree">Bitcoin Core integration/staging tree</small></td>
-<td><span class="language"><i style="--language:#f34b7d"></i>C++</span></td>
-<td class="num"><span class="stars">92,151<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：90,864；2026-12-05：91,081；2026-12-06：91,337；2026-12-07：91,787；2026-12-08：92,151"><title>2026-12-04：90,864；2026-12-05：91,081；2026-12-06：91,337；2026-12-07：91,787；2026-12-08：92,151</title><polyline points="4.0,20.0 22.0,17.3 40.0,14.1 58.0,8.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+364</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="thesysdev/openui"
- data-day="1477"
- data-month=""
- data-rate=""
- data-stars="21005" data-date="2026-12-08" data-week=""
- data-growth="7.563498566161409"><td class="row-number"></td><td class="project"><a href="https://github.com/thesysdev/openui">thesysdev/openui</a>
-<small title="The Open Standard for Generative UI">The Open Standard for Generative UI</small></td>
-<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
-<td class="num"><span class="stars">21,005<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：16,698；2026-12-05：17,332；2026-12-06：18,360；2026-12-07：19,528；2026-12-08：21,005"><title>2026-12-04：16,698；2026-12-05：17,332；2026-12-06：18,360；2026-12-07：19,528；2026-12-08：21,005</title><polyline points="4.0,20.0 22.0,17.6 40.0,13.8 58.0,9.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+1,477</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="infisical/infisical"
- data-day="555"
- data-month=""
- data-rate=""
- data-stars="33224" data-date="2026-12-08" data-week=""
- data-growth="1.6988582448192475"><td class="row-number"></td><td class="project"><a href="https://github.com/Infisical/infisical">Infisical/infisical</a>
-<small title="Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.">Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</small></td>
-<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
-<td class="num"><span class="stars">33,224<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：31,081；2026-12-05：31,443；2026-12-06：32,046；2026-12-07：32,669；2026-12-08：33,224"><title>2026-12-04：31,081；2026-12-05：31,443；2026-12-06：32,046；2026-12-07：32,669；2026-12-08：33,224</title><polyline points="4.0,20.0 22.0,17.3 40.0,12.8 58.0,8.1 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+555</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="jesdga95/basalt"
- data-day="731"
- data-month=""
- data-rate=""
- data-stars="4260" data-date="2026-12-08" data-week=""
- data-growth="20.714083309719467"><td class="row-number"></td><td class="project"><a href="https://github.com/jesdga95/basalt">jesdga95/basalt</a>
-<small title="Local inference engine optimized for NVIDIA Blackwell">Local inference engine optimized for NVIDIA Blackwell</small></td>
-<td><span class="language"><i style="--language:#f34b7d"></i>C++</span></td>
-<td class="num"><span class="stars">4,260<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-07：3,529；2026-12-08：4,260"><title>2026-12-07：3,529；2026-12-08：4,260</title><polyline points="4.0,20.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+731</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="magnitudedev/magnitude"
- data-day=""
- data-month=""
- data-rate=""
- data-stars="12209" data-date="2026-12-08" data-week=""
- data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a>
-<small title="Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.">Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</small></td>
-<td><span class="language"><i style="--language:#dea584"></i>Rust</span></td>
-<td class="num"><span class="stars">12,209<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-08：12,209"><title>2026-12-08：12,209</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
-<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="unslothai/unsloth"
- data-day="531"
- data-month=""
- data-rate=""
- data-stars="82279" data-date="2026-12-08" data-week=""
- data-growth="0.6495571757107208"><td class="row-number"></td><td class="project"><a href="https://github.com/unslothai/unsloth">unslothai/unsloth</a>
-<small title="Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.">Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">82,279<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-06：81,279；2026-12-07：81,748；2026-12-08：82,279"><title>2026-12-06：81,279；2026-12-07：81,748；2026-12-08：82,279</title><polyline points="4.0,20.0 40.0,12.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+531</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="jundot/omlx"
- data-day="266"
- data-month=""
- data-rate=""
- data-stars="25075" data-date="2026-12-08" data-week=""
- data-growth="1.0721915433915112"><td class="row-number"></td><td class="project"><a href="https://github.com/jundot/omlx">jundot/omlx</a>
-<small title="LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar">LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">25,075<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-06：24,520；2026-12-07：24,809；2026-12-08：25,075"><title>2026-12-06：24,520；2026-12-07：24,809；2026-12-08：25,075</title><polyline points="4.0,20.0 40.0,11.7 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+266</span></td><td class="num"><span class="delta neutral">暂无</span></td>
 <td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
 <button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
 <button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
@@ -267,32 +787,6 @@ header { justify-content:space-between }
 <td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
 <button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
 <button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="jackwener/opencli"
- data-day=""
- data-month=""
- data-rate=""
- data-stars="32447" data-date="2026-12-08" data-week=""
- data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/jackwener/OpenCLI">jackwener/OpenCLI</a>
-<small title="Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.">Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.</small></td>
-<td><span class="language"><i style="--language:#f1e05a"></i>JavaScript</span></td>
-<td class="num"><span class="stars">32,447<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-08：32,447"><title>2026-12-08：32,447</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
-<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="chromedevtools/chrome-devtools-mcp"
- data-day="495"
- data-month=""
- data-rate="3.1042350159042083"
- data-stars="61911" data-date="2026-12-08" data-week="1864"
- data-growth="0.805978898007034"><td class="row-number"></td><td class="project"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a>
-<small title="面向编程智能体的 Chrome 开发者工具。">面向编程智能体的 Chrome 开发者工具。</small></td>
-<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
-<td class="num"><span class="stars">61,911<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-16：57,335；2026-11-17：57,976；2026-11-18：58,173；2026-11-19：58,245；2026-11-20：58,397；2026-11-21：58,568；2026-11-22：58,709；2026-11-23：58,874；2026-11-24：59,089；2026-11-25：59,247；2026-11-26：59,389；2026-11-27：59,529；2026-11-28：59,644；2026-11-29：59,742；2026-11-30：59,853；2026-12-01：60,047；2026-12-03：60,187；2026-12-04：60,440；2026-12-05：60,662；2026-12-06：61,040；2026-12-07：61,416；2026-12-08：61,911"><title>2026-11-16：57,335；2026-11-17：57,976；2026-11-18：58,173；2026-11-19：58,245；2026-11-20：58,397；2026-11-21：58,568；2026-11-22：58,709；2026-11-23：58,874；2026-11-24：59,089；2026-11-25：59,247；2026-11-26：59,389；2026-11-27：59,529；2026-11-28：59,644；2026-11-29：59,742；2026-11-30：59,853；2026-12-01：60,047；2026-12-03：60,187；2026-12-04：60,440；2026-12-05：60,662；2026-12-06：61,040；2026-12-07：61,416；2026-12-08：61,911</title><polyline points="4.0,20.0 7.4,17.8 10.9,17.1 14.3,16.8 17.7,16.3 21.1,15.7 24.6,15.2 28.0,14.6 31.4,13.9 34.9,13.3 38.3,12.8 41.7,12.3 45.1,11.9 48.6,11.6 52.0,11.2 55.4,10.5 58.9,10.0 62.3,9.1 65.7,8.4 69.1,7.0 72.6,5.7 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+495</span></td><td class="num"><span class="delta positive">+1,864</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
 <tr data-repo="avelino/awesome-go"
  data-day=""
  data-month=""
@@ -319,266 +813,6 @@ header { justify-content:space-between }
 <td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
 <button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
 <button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="bittersecurity/decepticon"
- data-day="842"
- data-month=""
- data-rate=""
- data-stars="8786" data-date="2026-12-08" data-week=""
- data-growth="10.599194360523665"><td class="row-number"></td><td class="project"><a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a>
-<small title="Autonomous Hacking Agent for Red Team">Autonomous Hacking Agent for Red Team</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">8,786<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-05：7,258；2026-12-07：7,944；2026-12-08：8,786"><title>2026-12-05：7,258；2026-12-07：7,944；2026-12-08：8,786</title><polyline points="4.0,20.0 40.0,12.8 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+842</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="anthropics/formal-math"
- data-day="105"
- data-month=""
- data-rate=""
- data-stars="2255" data-date="2026-12-08" data-week=""
- data-growth="4.883720930232558"><td class="row-number"></td><td class="project"><a href="https://github.com/anthropics/formal-math">anthropics/formal-math</a>
-<small title=""></small></td>
-<td><span class="language"><i style="--language:#8b949e"></i>Lean</span></td>
-<td class="num"><span class="stars">2,255<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：1,843；2026-12-05：1,943；2026-12-06：2,042；2026-12-07：2,150；2026-12-08：2,255"><title>2026-12-04：1,843；2026-12-05：1,943；2026-12-06：2,042；2026-12-07：2,150；2026-12-08：2,255</title><polyline points="4.0,20.0 22.0,16.1 40.0,12.3 58.0,8.1 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+105</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="voltagent/awesome-design-md"
- data-day="1077"
- data-month=""
- data-rate=""
- data-stars="137062" data-date="2026-12-08" data-week=""
- data-growth="0.7919991175497297"><td class="row-number"></td><td class="project"><a href="https://github.com/VoltAgent/awesome-design-md">VoltAgent/awesome-design-md</a>
-<small title="A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.">A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</small></td>
-<td><span class="language"><i style="--language:#8b949e"></i>—</span></td>
-<td class="num"><span class="stars">137,062<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：132,403；2026-12-05：133,617；2026-12-06：134,978；2026-12-07：135,985；2026-12-08：137,062"><title>2026-12-04：132,403；2026-12-05：133,617；2026-12-06：134,978；2026-12-07：135,985；2026-12-08：137,062</title><polyline points="4.0,20.0 22.0,15.8 40.0,11.2 58.0,7.7 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+1,077</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="stablyai/orca"
- data-day="3772"
- data-month=""
- data-rate=""
- data-stars="164673" data-date="2026-12-08" data-week=""
- data-growth="2.3442986681251203"><td class="row-number"></td><td class="project"><a href="https://github.com/stablyai/orca">stablyai/orca</a>
-<small title="Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.">Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</small></td>
-<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
-<td class="num"><span class="stars">164,673<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：155,532；2026-12-05：156,739；2026-12-06：158,517；2026-12-07：160,901；2026-12-08：164,673"><title>2026-12-04：155,532；2026-12-05：156,739；2026-12-06：158,517；2026-12-07：160,901；2026-12-08：164,673</title><polyline points="4.0,20.0 22.0,17.9 40.0,14.8 58.0,10.6 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+3,772</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="p-e-w/heretic"
- data-day="234"
- data-month=""
- data-rate=""
- data-stars="46324" data-date="2026-12-08" data-week=""
- data-growth="0.5077023215448037"><td class="row-number"></td><td class="project"><a href="https://github.com/p-e-w/heretic">p-e-w/heretic</a>
-<small title="Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more">Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">46,324<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：45,380；2026-12-05：45,535；2026-12-06：45,738；2026-12-07：46,090；2026-12-08：46,324"><title>2026-12-04：45,380；2026-12-05：45,535；2026-12-06：45,738；2026-12-07：46,090；2026-12-08：46,324</title><polyline points="4.0,20.0 22.0,17.4 40.0,13.9 58.0,8.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+234</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="kunkundi/crossdesk"
- data-day="449"
- data-month=""
- data-rate=""
- data-stars="12577" data-date="2026-12-08" data-week=""
- data-growth="3.7021767810026387"><td class="row-number"></td><td class="project"><a href="https://github.com/kunkundi/crossdesk">kunkundi/crossdesk</a>
-<small title="A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。">A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。</small></td>
-<td><span class="language"><i style="--language:#f34b7d"></i>C++</span></td>
-<td class="num"><span class="stars">12,577<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-07：12,128；2026-12-08：12,577"><title>2026-12-07：12,128；2026-12-08：12,577</title><polyline points="4.0,20.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+449</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="zhouxiaoka/autoclip"
- data-day="407"
- data-month=""
- data-rate="16.317508163777944"
- data-stars="23153" data-date="2026-12-08" data-week="3248"
- data-growth="1.7893255957091356"><td class="row-number"></td><td class="project"><a href="https://github.com/zhouxiaoka/autoclip">zhouxiaoka/autoclip</a>
-<small title="AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。">AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">23,153<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-20：11,424；2026-11-21：12,283；2026-11-22：12,921；2026-11-23：13,613；2026-11-24：14,739；2026-11-25：15,571；2026-11-26：16,345；2026-11-27：17,108；2026-11-28：17,673；2026-11-29：18,197；2026-11-30：18,813；2026-12-01：19,905；2026-12-03：20,865；2026-12-04：21,928；2026-12-05：22,138；2026-12-06：22,392；2026-12-07：22,746；2026-12-08：23,153"><title>2026-11-20：11,424；2026-11-21：12,283；2026-11-22：12,921；2026-11-23：13,613；2026-11-24：14,739；2026-11-25：15,571；2026-11-26：16,345；2026-11-27：17,108；2026-11-28：17,673；2026-11-29：18,197；2026-11-30：18,813；2026-12-01：19,905；2026-12-03：20,865；2026-12-04：21,928；2026-12-05：22,138；2026-12-06：22,392；2026-12-07：22,746；2026-12-08：23,153</title><polyline points="4.0,20.0 8.2,18.8 12.5,18.0 16.7,17.0 20.9,15.5 25.2,14.3 29.4,13.3 33.6,12.2 37.9,11.5 42.1,10.8 46.4,9.9 50.6,8.4 54.8,7.1 59.1,5.7 63.3,5.4 67.5,5.0 71.8,4.6 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+407</span></td><td class="num"><span class="delta positive">+3,248</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="mvanhorn/last30days-skill"
- data-day="571"
- data-month=""
- data-rate="4.4594577401173074"
- data-stars="82102" data-date="2026-12-08" data-week="3505"
- data-growth="0.7003471072352847"><td class="row-number"></td><td class="project"><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a>
-<small title="The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.">The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">82,102<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：68,704；2026-11-18：69,716；2026-11-19：70,166；2026-11-20：70,904；2026-11-21：71,515；2026-11-22：72,054；2026-11-23：72,848；2026-11-24：73,645；2026-11-25：74,432；2026-11-26：75,242；2026-11-27：75,897；2026-11-28：76,437；2026-11-29：76,923；2026-11-30：77,617；2026-12-01：78,597；2026-12-03：79,429；2026-12-04：80,503；2026-12-05：80,746；2026-12-06：81,107；2026-12-07：81,531；2026-12-08：82,102"><title>2026-11-17：68,704；2026-11-18：69,716；2026-11-19：70,166；2026-11-20：70,904；2026-11-21：71,515；2026-11-22：72,054；2026-11-23：72,848；2026-11-24：73,645；2026-11-25：74,432；2026-11-26：75,242；2026-11-27：75,897；2026-11-28：76,437；2026-11-29：76,923；2026-11-30：77,617；2026-12-01：78,597；2026-12-03：79,429；2026-12-04：80,503；2026-12-05：80,746；2026-12-06：81,107；2026-12-07：81,531；2026-12-08：82,102</title><polyline points="4.0,20.0 7.6,18.8 11.2,18.3 14.8,17.4 18.4,16.6 22.0,16.0 25.6,15.1 29.2,14.1 32.8,13.2 36.4,12.2 40.0,11.4 43.6,10.8 47.2,10.2 50.8,9.4 54.4,8.2 58.0,7.2 61.6,5.9 65.2,5.6 68.8,5.2 72.4,4.7 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+571</span></td><td class="num"><span class="delta positive">+3,505</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="cathrynlavery/diagram-design"
- data-day="555"
- data-month=""
- data-rate="4.9577839161932555"
- data-stars="80553" data-date="2026-12-08" data-week="3805"
- data-growth="0.6937673441836046"><td class="row-number"></td><td class="project"><a href="https://github.com/cathrynlavery/diagram-design">cathrynlavery/diagram-design</a>
-<small title="Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.">Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.</small></td>
-<td><span class="language"><i style="--language:#e34c26"></i>HTML</span></td>
-<td class="num"><span class="stars">80,553<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-20：68,751；2026-11-21：69,356；2026-11-22：69,842；2026-11-23：70,400；2026-11-24：71,199；2026-11-25：72,251；2026-11-26：73,221；2026-11-27：73,997；2026-11-28：74,524；2026-11-29：75,005；2026-11-30：75,618；2026-12-01：76,748；2026-12-03：77,735；2026-12-04：78,944；2026-12-05：79,233；2026-12-06：79,604；2026-12-07：79,998；2026-12-08：80,553"><title>2026-11-20：68,751；2026-11-21：69,356；2026-11-22：69,842；2026-11-23：70,400；2026-11-24：71,199；2026-11-25：72,251；2026-11-26：73,221；2026-11-27：73,997；2026-11-28：74,524；2026-11-29：75,005；2026-11-30：75,618；2026-12-01：76,748；2026-12-03：77,735；2026-12-04：78,944；2026-12-05：79,233；2026-12-06：79,604；2026-12-07：79,998；2026-12-08：80,553</title><polyline points="4.0,20.0 8.2,19.2 12.5,18.5 16.7,17.8 20.9,16.7 25.2,15.3 29.4,13.9 33.6,12.9 37.9,12.2 42.1,11.5 46.4,10.7 50.6,9.2 54.8,7.8 59.1,6.2 63.3,5.8 67.5,5.3 71.8,4.8 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+555</span></td><td class="num"><span class="delta positive">+3,805</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="elementalsouls/claude-bughunter"
- data-day="520"
- data-month=""
- data-rate="18.086517617368234"
- data-stars="36497" data-date="2026-12-08" data-week="5590"
- data-growth="1.4453678739194484"><td class="row-number"></td><td class="project"><a href="https://github.com/elementalsouls/Claude-BugHunter">elementalsouls/Claude-BugHunter</a>
-<small title="A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.">A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">36,497<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-16：6,924；2026-11-17：8,482；2026-11-18：10,768；2026-11-20：12,750；2026-11-21：14,493；2026-11-22：16,203；2026-11-23：18,085；2026-11-24：20,207；2026-11-25：21,752；2026-11-26：23,270；2026-11-27：24,876；2026-11-28：26,295；2026-11-29：27,464；2026-11-30：28,825；2026-12-01：30,907；2026-12-03：32,860；2026-12-04：35,024；2026-12-05：35,372；2026-12-07：35,977；2026-12-08：36,497"><title>2026-11-16：6,924；2026-11-17：8,482；2026-11-18：10,768；2026-11-20：12,750；2026-11-21：14,493；2026-11-22：16,203；2026-11-23：18,085；2026-11-24：20,207；2026-11-25：21,752；2026-11-26：23,270；2026-11-27：24,876；2026-11-28：26,295；2026-11-29：27,464；2026-11-30：28,825；2026-12-01：30,907；2026-12-03：32,860；2026-12-04：35,024；2026-12-05：35,372；2026-12-07：35,977；2026-12-08：36,497</title><polyline points="4.0,20.0 7.8,19.2 11.6,17.9 15.4,16.8 19.2,15.9 22.9,15.0 26.7,14.0 30.5,12.8 34.3,12.0 38.1,11.2 41.9,10.3 45.7,9.5 49.5,8.9 53.3,8.2 57.1,7.0 60.8,6.0 64.6,4.8 68.4,4.6 72.2,4.3 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+520</span></td><td class="num"><span class="delta positive">+5,590</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="cursor/plugins"
- data-day="239"
- data-month=""
- data-rate="8.020255606462502"
- data-stars="22398" data-date="2026-12-08" data-week="1663"
- data-growth="1.0785685274606254"><td class="row-number"></td><td class="project"><a href="https://github.com/cursor/plugins">cursor/plugins</a>
-<small title="Cursor plugin specification and official plugins">Cursor plugin specification and official plugins</small></td>
-<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
-<td class="num"><span class="stars">22,398<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：16,787；2026-11-18：17,097；2026-11-19：17,285；2026-11-20：17,601；2026-11-21：17,883；2026-11-22：18,132；2026-11-23：18,504；2026-11-24：18,910；2026-11-25：19,303；2026-11-26：19,590；2026-11-27：19,830；2026-11-28：20,044；2026-11-29：20,219；2026-11-30：20,425；2026-12-01：20,735；2026-12-03：21,026；2026-12-04：21,514；2026-12-05：21,695；2026-12-06：21,938；2026-12-07：22,159；2026-12-08：22,398"><title>2026-11-17：16,787；2026-11-18：17,097；2026-11-19：17,285；2026-11-20：17,601；2026-11-21：17,883；2026-11-22：18,132；2026-11-23：18,504；2026-11-24：18,910；2026-11-25：19,303；2026-11-26：19,590；2026-11-27：19,830；2026-11-28：20,044；2026-11-29：20,219；2026-11-30：20,425；2026-12-01：20,735；2026-12-03：21,026；2026-12-04：21,514；2026-12-05：21,695；2026-12-06：21,938；2026-12-07：22,159；2026-12-08：22,398</title><polyline points="4.0,20.0 7.6,19.1 11.2,18.6 14.8,17.7 18.4,16.9 22.0,16.2 25.6,15.1 29.2,13.9 32.8,12.8 36.4,12.0 40.0,11.3 43.6,10.7 47.2,10.2 50.8,9.6 54.4,8.7 58.0,7.9 61.6,6.5 65.2,6.0 68.8,5.3 72.4,4.7 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+239</span></td><td class="num"><span class="delta positive">+1,663</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="google-labs-code/stitch-skills"
- data-day="249"
- data-month=""
- data-rate="14.506602959718627"
- data-stars="17255" data-date="2026-12-08" data-week="2186"
- data-growth="1.4641891097259792"><td class="row-number"></td><td class="project"><a href="https://github.com/google-labs-code/stitch-skills">google-labs-code/stitch-skills</a>
-<small title="配合 Stitch MCP 服务器使用的智能体技能库。技能遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code 和 Cursor 等编程助手。">配合 Stitch MCP 服务器使用的智能体技能库。技能遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code 和 Cursor 等编程助手。</small></td>
-<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
-<td class="num"><span class="stars">17,255<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-16：9,527；2026-11-17：9,963；2026-11-18：10,311；2026-11-19：10,456；2026-11-20：10,773；2026-11-21：11,093；2026-11-22：11,484；2026-11-23：11,979；2026-11-24：12,423；2026-11-25：12,739；2026-11-26：13,042；2026-11-27：13,347；2026-11-28：13,637；2026-11-29：13,945；2026-11-30：14,419；2026-12-01：15,069；2026-12-03：15,613；2026-12-04：16,357；2026-12-05：16,519；2026-12-06：16,754；2026-12-07：17,006；2026-12-08：17,255"><title>2026-11-16：9,527；2026-11-17：9,963；2026-11-18：10,311；2026-11-19：10,456；2026-11-20：10,773；2026-11-21：11,093；2026-11-22：11,484；2026-11-23：11,979；2026-11-24：12,423；2026-11-25：12,739；2026-11-26：13,042；2026-11-27：13,347；2026-11-28：13,637；2026-11-29：13,945；2026-11-30：14,419；2026-12-01：15,069；2026-12-03：15,613；2026-12-04：16,357；2026-12-05：16,519；2026-12-06：16,754；2026-12-07：17,006；2026-12-08：17,255</title><polyline points="4.0,20.0 7.4,19.1 10.9,18.4 14.3,18.1 17.7,17.4 21.1,16.8 24.6,15.9 28.0,14.9 31.4,14.0 34.9,13.3 38.3,12.7 41.7,12.1 45.1,11.5 48.6,10.9 52.0,9.9 55.4,8.5 58.9,7.4 62.3,5.9 65.7,5.5 69.1,5.0 72.6,4.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+249</span></td><td class="num"><span class="delta positive">+2,186</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="obra/superpowers"
- data-day="622"
- data-month=""
- data-rate="1.0175927938370886"
- data-stars="334643" data-date="2026-12-08" data-week="3371"
- data-growth="0.18621583672882844"><td class="row-number"></td><td class="project"><a href="https://github.com/obra/superpowers">obra/superpowers</a>
-<small title="An agentic skills framework &amp; software development methodology that works.">An agentic skills framework &amp; software development methodology that works.</small></td>
-<td><span class="language"><i style="--language:#89e051"></i>Shell</span></td>
-<td class="num"><span class="stars">334,643<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：319,067；2026-11-18：319,808；2026-11-19：321,424；2026-11-20：322,205；2026-11-21：322,932；2026-11-22：323,796；2026-11-23：324,271；2026-11-24：325,321；2026-11-25：325,960；2026-11-26：326,771；2026-11-27：327,632；2026-11-28：328,434；2026-11-29：329,227；2026-11-30：330,018；2026-12-01：331,272；2026-12-03：331,245；2026-12-04：332,578；2026-12-05：332,904；2026-12-06：333,395；2026-12-07：334,021；2026-12-08：334,643"><title>2026-11-17：319,067；2026-11-18：319,808；2026-11-19：321,424；2026-11-20：322,205；2026-11-21：322,932；2026-11-22：323,796；2026-11-23：324,271；2026-11-24：325,321；2026-11-25：325,960；2026-11-26：326,771；2026-11-27：327,632；2026-11-28：328,434；2026-11-29：329,227；2026-11-30：330,018；2026-12-01：331,272；2026-12-03：331,245；2026-12-04：332,578；2026-12-05：332,904；2026-12-06：333,395；2026-12-07：334,021；2026-12-08：334,643</title><polyline points="4.0,20.0 7.6,19.2 11.2,17.6 14.8,16.8 18.4,16.0 22.0,15.1 25.6,14.7 29.2,13.6 32.8,12.9 36.4,12.1 40.0,11.2 43.6,10.4 47.2,9.6 50.8,8.8 54.4,7.5 58.0,7.5 61.6,6.1 65.2,5.8 68.8,5.3 72.4,4.6 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+622</span></td><td class="num"><span class="delta positive">+3,371</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="backnotprop/plannotator"
- data-day="161"
- data-month=""
- data-rate="5.820138932348708"
- data-stars="16909" data-date="2026-12-08" data-week="930"
- data-growth="0.9613088129925962"><td class="row-number"></td><td class="project"><a href="https://github.com/backnotprop/plannotator">backnotprop/plannotator</a>
-<small title="用于管理和跟进智能体工作的协作空间。支持梳理需求、制定计划、批注、审查代码和团队共享，并可一键把反馈发给智能体。">用于管理和跟进智能体工作的协作空间。支持梳理需求、制定计划、批注、审查代码和团队共享，并可一键把反馈发给智能体。</small></td>
-<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
-<td class="num"><span class="stars">16,909<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-16：12,151；2026-11-17：12,939；2026-11-18：13,313；2026-11-19：13,491；2026-11-20：13,702；2026-11-21：13,929；2026-11-22：14,189；2026-11-23：14,477；2026-11-24：14,738；2026-11-25：14,935；2026-11-26：15,117；2026-11-27：15,291；2026-11-28：15,446；2026-11-29：15,576；2026-11-30：15,723；2026-12-01：15,979；2026-12-03：16,176；2026-12-04：16,449；2026-12-05：16,516；2026-12-06：16,625；2026-12-07：16,748；2026-12-08：16,909"><title>2026-11-16：12,151；2026-11-17：12,939；2026-11-18：13,313；2026-11-19：13,491；2026-11-20：13,702；2026-11-21：13,929；2026-11-22：14,189；2026-11-23：14,477；2026-11-24：14,738；2026-11-25：14,935；2026-11-26：15,117；2026-11-27：15,291；2026-11-28：15,446；2026-11-29：15,576；2026-11-30：15,723；2026-12-01：15,979；2026-12-03：16,176；2026-12-04：16,449；2026-12-05：16,516；2026-12-06：16,625；2026-12-07：16,748；2026-12-08：16,909</title><polyline points="4.0,20.0 7.4,17.4 10.9,16.1 14.3,15.5 17.7,14.8 21.1,14.0 24.6,13.1 28.0,12.2 31.4,11.3 34.9,10.6 38.3,10.0 41.7,9.4 45.1,8.9 48.6,8.5 52.0,8.0 55.4,7.1 58.9,6.5 62.3,5.5 65.7,5.3 69.1,5.0 72.6,4.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+161</span></td><td class="num"><span class="delta positive">+930</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="anthropics/skills"
- data-day="455"
- data-month=""
- data-rate="1.3003516860241746"
- data-stars="205662" data-date="2026-12-08" data-week="2640"
- data-growth="0.2217273289897518"><td class="row-number"></td><td class="project"><a href="https://github.com/anthropics/skills">anthropics/skills</a>
-<small title="Public repository for Agent Skills">Public repository for Agent Skills</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">205,662<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：196,516；2026-11-18：197,060；2026-11-19：197,287；2026-11-20：197,760；2026-11-21：198,108；2026-11-22：198,531；2026-11-23：199,078；2026-11-24：199,601；2026-11-25：200,085；2026-11-26：200,624；2026-11-27：201,126；2026-11-28：201,584；2026-11-29：201,994；2026-11-30：202,416；2026-12-01：203,022；2026-12-03：203,581；2026-12-04：204,228；2026-12-05：204,454；2026-12-06：204,818；2026-12-07：205,207；2026-12-08：205,662"><title>2026-11-17：196,516；2026-11-18：197,060；2026-11-19：197,287；2026-11-20：197,760；2026-11-21：198,108；2026-11-22：198,531；2026-11-23：199,078；2026-11-24：199,601；2026-11-25：200,085；2026-11-26：200,624；2026-11-27：201,126；2026-11-28：201,584；2026-11-29：201,994；2026-11-30：202,416；2026-12-01：203,022；2026-12-03：203,581；2026-12-04：204,228；2026-12-05：204,454；2026-12-06：204,818；2026-12-07：205,207；2026-12-08：205,662</title><polyline points="4.0,20.0 7.6,19.0 11.2,18.7 14.8,17.8 18.4,17.2 22.0,16.5 25.6,15.5 29.2,14.6 32.8,13.8 36.4,12.8 40.0,11.9 43.6,11.1 47.2,10.4 50.8,9.7 54.4,8.6 58.0,7.6 61.6,6.5 65.2,6.1 68.8,5.5 72.4,4.8 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+455</span></td><td class="num"><span class="delta positive">+2,640</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="hkuds/cli-anything"
- data-day="314"
- data-month=""
- data-rate="3.9181371131038474"
- data-stars="71849" data-date="2026-12-08" data-week="2709"
- data-growth="0.4389459705039491"><td class="row-number"></td><td class="project"><a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a>
-<small title="&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/">&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">71,849<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-18：59,444；2026-11-19：59,900；2026-11-20：60,676；2026-11-21：61,473；2026-11-22：62,131；2026-11-23：62,895；2026-11-24：63,998；2026-11-25：65,021；2026-11-26：65,823；2026-11-27：66,501；2026-11-28：67,088；2026-11-29：67,622；2026-11-30：68,319；2026-12-01：69,140；2026-12-03：69,842；2026-12-04：70,822；2026-12-05：71,042；2026-12-06：71,309；2026-12-07：71,535；2026-12-08：71,849"><title>2026-11-18：59,444；2026-11-19：59,900；2026-11-20：60,676；2026-11-21：61,473；2026-11-22：62,131；2026-11-23：62,895；2026-11-24：63,998；2026-11-25：65,021；2026-11-26：65,823；2026-11-27：66,501；2026-11-28：67,088；2026-11-29：67,622；2026-11-30：68,319；2026-12-01：69,140；2026-12-03：69,842；2026-12-04：70,822；2026-12-05：71,042；2026-12-06：71,309；2026-12-07：71,535；2026-12-08：71,849</title><polyline points="4.0,20.0 7.8,19.4 11.6,18.4 15.4,17.4 19.2,16.5 22.9,15.5 26.7,14.1 30.5,12.8 34.3,11.8 38.1,10.9 41.9,10.1 45.7,9.5 49.5,8.6 53.3,7.5 57.1,6.6 60.8,5.3 64.6,5.0 68.4,4.7 72.2,4.4 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+314</span></td><td class="num"><span class="delta positive">+2,709</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="kajisho5/ffmpeg-skill"
- data-day="277"
- data-month=""
- data-rate="13.8626577018962"
- data-stars="15072" data-date="2026-12-08" data-week="1835"
- data-growth="1.8722541399121324"><td class="row-number"></td><td class="project"><a href="https://github.com/kajisho5/ffmpeg-skill">kajisho5/ffmpeg-skill</a>
-<small title="Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.">Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">15,072<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-20：8,429；2026-11-21：8,926；2026-11-22：9,326；2026-11-23：9,807；2026-11-24：10,378；2026-11-25：10,779；2026-11-26：11,191；2026-11-27：11,601；2026-11-28：11,975；2026-11-29：12,336；2026-11-30：12,731；2026-12-01：13,237；2026-12-03：13,638；2026-12-04：14,156；2026-12-05：14,311；2026-12-06：14,539；2026-12-07：14,795；2026-12-08：15,072"><title>2026-11-20：8,429；2026-11-21：8,926；2026-11-22：9,326；2026-11-23：9,807；2026-11-24：10,378；2026-11-25：10,779；2026-11-26：11,191；2026-11-27：11,601；2026-11-28：11,975；2026-11-29：12,336；2026-11-30：12,731；2026-12-01：13,237；2026-12-03：13,638；2026-12-04：14,156；2026-12-05：14,311；2026-12-06：14,539；2026-12-07：14,795；2026-12-08：15,072</title><polyline points="4.0,20.0 8.2,18.8 12.5,17.8 16.7,16.7 20.9,15.3 25.2,14.3 29.4,13.3 33.6,12.4 37.9,11.5 42.1,10.6 46.4,9.6 50.6,8.4 54.8,7.5 59.1,6.2 63.3,5.8 67.5,5.3 71.8,4.7 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+277</span></td><td class="num"><span class="delta positive">+1,835</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="pingdotgg/t3code"
- data-day="1418"
- data-month=""
- data-rate="8.363012179030582"
- data-stars="92801" data-date="2026-12-08" data-week="7162"
- data-growth="1.551710930917129"><td class="row-number"></td><td class="project"><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a>
-<small title="The best way to control Claude Code, Codex and more from any computer or phone">The best way to control Claude Code, Codex and more from any computer or phone</small></td>
-<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
-<td class="num"><span class="stars">92,801<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：63,725；2026-11-18：64,904；2026-11-19：65,406；2026-11-20：66,613；2026-11-21：68,057；2026-11-22：69,701；2026-11-23：72,141；2026-11-24：75,668；2026-11-25：77,999；2026-11-26：79,776；2026-11-27：81,183；2026-11-28：82,336；2026-11-29：83,078；2026-11-30：84,125；2026-12-01：85,639；2026-12-03：87,161；2026-12-04：89,015；2026-12-05：89,608；2026-12-06：90,409；2026-12-07：91,383；2026-12-08：92,801"><title>2026-11-17：63,725；2026-11-18：64,904；2026-11-19：65,406；2026-11-20：66,613；2026-11-21：68,057；2026-11-22：69,701；2026-11-23：72,141；2026-11-24：75,668；2026-11-25：77,999；2026-11-26：79,776；2026-11-27：81,183；2026-11-28：82,336；2026-11-29：83,078；2026-11-30：84,125；2026-12-01：85,639；2026-12-03：87,161；2026-12-04：89,015；2026-12-05：89,608；2026-12-06：90,409；2026-12-07：91,383；2026-12-08：92,801</title><polyline points="4.0,20.0 7.6,19.4 11.2,19.1 14.8,18.4 18.4,17.6 22.0,16.7 25.6,15.4 29.2,13.4 32.8,12.1 36.4,11.2 40.0,10.4 43.6,9.8 47.2,9.4 50.8,8.8 54.4,7.9 58.0,7.1 61.6,6.1 65.2,5.8 68.8,5.3 72.4,4.8 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+1,418</span></td><td class="num"><span class="delta positive">+7,162</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="tradermonty/claude-trading-skills"
- data-day="122"
- data-month=""
- data-rate="9.872029250457038"
- data-stars="10217" data-date="2026-12-08" data-week="918"
- data-growth="1.2085190688459633"><td class="row-number"></td><td class="project"><a href="https://github.com/tradermonty/claude-trading-skills">tradermonty/claude-trading-skills</a>
-<small title="面向股票投资者和交易者的 Claude Code 技能，涵盖市场分析、技术图表、经济日历、股票筛选和交易策略开发。">面向股票投资者和交易者的 Claude Code 技能，涵盖市场分析、技术图表、经济日历、股票筛选和交易策略开发。</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">10,217<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-16：5,907；2026-11-17：6,773；2026-11-18：7,019；2026-11-19：7,101；2026-11-20：7,280；2026-11-21：7,456；2026-11-22：7,644；2026-11-23：7,814；2026-11-24：8,150；2026-11-25：8,333；2026-11-26：8,481；2026-11-27：8,625；2026-11-28：8,752；2026-11-29：8,857；2026-11-30：9,096；2026-12-01：9,299；2026-12-03：9,485；2026-12-04：9,703；2026-12-05：9,797；2026-12-06：9,934；2026-12-07：10,095；2026-12-08：10,217"><title>2026-11-16：5,907；2026-11-17：6,773；2026-11-18：7,019；2026-11-19：7,101；2026-11-20：7,280；2026-11-21：7,456；2026-11-22：7,644；2026-11-23：7,814；2026-11-24：8,150；2026-11-25：8,333；2026-11-26：8,481；2026-11-27：8,625；2026-11-28：8,752；2026-11-29：8,857；2026-11-30：9,096；2026-12-01：9,299；2026-12-03：9,485；2026-12-04：9,703；2026-12-05：9,797；2026-12-06：9,934；2026-12-07：10,095；2026-12-08：10,217</title><polyline points="4.0,20.0 7.4,16.8 10.9,15.9 14.3,15.6 17.7,14.9 21.1,14.2 24.6,13.6 28.0,12.9 31.4,11.7 34.9,11.0 38.3,10.4 41.7,9.9 45.1,9.4 48.6,9.0 52.0,8.2 55.4,7.4 58.9,6.7 62.3,5.9 65.7,5.6 69.1,5.1 72.6,4.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+122</span></td><td class="num"><span class="delta positive">+918</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="obsidianmd/obsidian-skills"
- data-day="393"
- data-month=""
- data-rate="3.1776071518690747"
- data-stars="57245" data-date="2026-12-08" data-week="1763"
- data-growth="0.6912685569549004"><td class="row-number"></td><td class="project"><a href="https://github.com/obsidianmd/obsidian-skills">obsidianmd/obsidian-skills</a>
-<small title="Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.">Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.</small></td>
-<td><span class="language"><i style="--language:#89e051"></i>Shell</span></td>
-<td class="num"><span class="stars">57,245<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-27：54,083；2026-11-28：54,386；2026-11-29：54,668；2026-11-30：55,106；2026-12-01：55,482；2026-12-03：55,806；2026-12-04：56,074；2026-12-06：56,494；2026-12-07：56,852；2026-12-08：57,245"><title>2026-11-27：54,083；2026-11-28：54,386；2026-11-29：54,668；2026-11-30：55,106；2026-12-01：55,482；2026-12-03：55,806；2026-12-04：56,074；2026-12-06：56,494；2026-12-07：56,852；2026-12-08：57,245</title><polyline points="4.0,20.0 12.0,18.5 20.0,17.0 28.0,14.8 36.0,12.9 44.0,11.3 52.0,9.9 60.0,7.8 68.0,6.0 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+393</span></td><td class="num"><span class="delta positive">+1,763</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
 <tr data-repo="milind-soni/openmausbot"
  data-day="241"
  data-month=""
@@ -589,45 +823,6 @@ header { justify-content:space-between }
 <td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
 <td class="num"><span class="stars">31,308<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-18：25,228；2026-11-19：25,472；2026-11-20：25,884；2026-11-21：26,250；2026-11-22：26,542；2026-11-23：26,891；2026-11-24：27,276；2026-11-25：27,601；2026-11-26：27,897；2026-11-27：28,230；2026-11-28：28,609；2026-11-29：28,857；2026-11-30：29,129；2026-12-01：29,600；2026-12-03：29,999；2026-12-04：30,455；2026-12-05：30,652；2026-12-06：30,873；2026-12-07：31,067；2026-12-08：31,308"><title>2026-11-18：25,228；2026-11-19：25,472；2026-11-20：25,884；2026-11-21：26,250；2026-11-22：26,542；2026-11-23：26,891；2026-11-24：27,276；2026-11-25：27,601；2026-11-26：27,897；2026-11-27：28,230；2026-11-28：28,609；2026-11-29：28,857；2026-11-30：29,129；2026-12-01：29,600；2026-12-03：29,999；2026-12-04：30,455；2026-12-05：30,652；2026-12-06：30,873；2026-12-07：31,067；2026-12-08：31,308</title><polyline points="4.0,20.0 7.8,19.4 11.6,18.3 15.4,17.3 19.2,16.5 22.9,15.6 26.7,14.6 30.5,13.8 34.3,13.0 38.1,12.1 41.9,11.1 45.7,10.4 49.5,9.7 53.3,8.5 57.1,7.4 60.8,6.2 64.6,5.7 68.4,5.1 72.2,4.6 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
 <td class="num"><span class="delta positive">+241</span></td><td class="num"><span class="delta positive">+1,708</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="zhulinsen/daily_stock_analysis"
- data-day="268"
- data-month=""
- data-rate=""
- data-stars="76732" data-date="2026-12-08" data-week=""
- data-growth="0.35049173467252565"><td class="row-number"></td><td class="project"><a href="https://github.com/ZhuLinsen/daily_stock_analysis">ZhuLinsen/daily_stock_analysis</a>
-<small title="LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.">LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">76,732<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：73,027；2026-11-18：73,293；2026-11-19：73,393；2026-12-04：75,916；2026-12-05：76,005；2026-12-06：76,191；2026-12-07：76,464；2026-12-08：76,732"><title>2026-11-17：73,027；2026-11-18：73,293；2026-11-19：73,393；2026-12-04：75,916；2026-12-05：76,005；2026-12-06：76,191；2026-12-07：76,464；2026-12-08：76,732</title><polyline points="4.0,20.0 14.3,18.9 24.6,18.4 34.9,7.5 45.1,7.1 55.4,6.3 65.7,5.2 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+268</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="ladybirdbrowser/ladybird"
- data-day="180"
- data-month=""
- data-rate=""
- data-stars="70979" data-date="2026-12-08" data-week=""
- data-growth="0.254240879108462"><td class="row-number"></td><td class="project"><a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a>
-<small title="Truly independent web browser">Truly independent web browser</small></td>
-<td><span class="language"><i style="--language:#dea584"></i>Rust</span></td>
-<td class="num"><span class="stars">70,979<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：70,342；2026-12-05：70,467；2026-12-07：70,799；2026-12-08：70,979"><title>2026-12-04：70,342；2026-12-05：70,467；2026-12-07：70,799；2026-12-08：70,979</title><polyline points="4.0,20.0 28.0,16.9 52.0,8.5 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+180</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="jingyaogong/minimind"
- data-day=""
- data-month=""
- data-rate="2.631152631152631"
- data-stars="76023" data-date="2026-12-08" data-week="1949"
- data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/jingyaogong/minimind">jingyaogong/minimind</a>
-<small title="🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.">🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">76,023<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：65,747；2026-11-18：66,136；2026-11-20：67,051；2026-11-21：67,748；2026-11-22：68,202；2026-11-23：68,833；2026-11-24：69,704；2026-11-25：70,439；2026-11-26：71,143；2026-11-27：71,802；2026-11-28：72,278；2026-11-29：72,610；2026-11-30：73,111；2026-12-01：74,074；2026-12-03：74,739；2026-12-04：75,261；2026-12-08：76,023"><title>2026-11-17：65,747；2026-11-18：66,136；2026-11-20：67,051；2026-11-21：67,748；2026-11-22：68,202；2026-11-23：68,833；2026-11-24：69,704；2026-11-25：70,439；2026-11-26：71,143；2026-11-27：71,802；2026-11-28：72,278；2026-11-29：72,610；2026-11-30：73,111；2026-12-01：74,074；2026-12-03：74,739；2026-12-04：75,261；2026-12-08：76,023</title><polyline points="4.0,20.0 8.5,19.4 13.0,18.0 17.5,16.9 22.0,16.2 26.5,15.2 31.0,13.8 35.5,12.7 40.0,11.6 44.5,10.6 49.0,9.8 53.5,9.3 58.0,8.5 62.5,7.0 67.0,6.0 71.5,5.2 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta positive">+1,949</span></td>
 <td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
 <button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
 <button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
@@ -653,19 +848,6 @@ header { justify-content:space-between }
 <small title="An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.">An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</small></td>
 <td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
 <td class="num"><span class="stars">160,846<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-08：160,846"><title>2026-12-08：160,846</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
-<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="andrewyng/openworker"
- data-day=""
- data-month=""
- data-rate=""
- data-stars="21513" data-date="2026-12-07" data-week=""
- data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/andrewyng/openworker">andrewyng/openworker</a>
-<small title=""></small></td>
-<td><span class="language"><i style="--language:#3572A5"></i>Python</span></td>
-<td class="num"><span class="stars">21,513<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：20,174；2026-12-05：20,485；2026-12-07：21,513"><title>2026-12-04：20,174；2026-12-05：20,485；2026-12-07：21,513</title><polyline points="4.0,20.0 40.0,16.3 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
 <td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
 <td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
 <button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
@@ -719,19 +901,6 @@ header { justify-content:space-between }
 <td><span class="language"><i style="--language:#89e051"></i>Shell</span></td>
 <td class="num"><span class="stars">340,598<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-04：338,915；2026-12-05：339,679；2026-12-06：340,598"><title>2026-12-04：338,915；2026-12-05：339,679；2026-12-06：340,598</title><polyline points="4.0,20.0 40.0,12.7 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
 <td class="num"><span class="delta positive">+919</span></td><td class="num"><span class="delta neutral">暂无</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="ggml-org/llama.cpp"
- data-day=""
- data-month=""
- data-rate=""
- data-stars="137691" data-date="2026-12-06" data-week=""
- data-growth=""><td class="row-number"></td><td class="project"><a href="https://github.com/ggml-org/llama.cpp">ggml-org/llama.cpp</a>
-<small title="LLM inference in C/C++">LLM inference in C/C++</small></td>
-<td><span class="language"><i style="--language:#f34b7d"></i>C++</span></td>
-<td class="num"><span class="stars">137,691<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-12-06：137,691"><title>2026-12-06：137,691</title><circle cx="40" cy="12" r="2.5" fill="currentColor"/></svg></span></td>
-<td class="num"><span class="delta neutral">暂无</span></td><td class="num"><span class="delta neutral">暂无</span></td>
 <td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
 <button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
 <button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
@@ -979,19 +1148,6 @@ header { justify-content:space-between }
 <td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
 <td class="num"><span class="stars">22,566<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-16：18,266；2026-11-17：19,843；2026-11-18：20,328；2026-11-19：20,475；2026-11-20：20,668；2026-11-21：20,842；2026-11-22：21,039；2026-11-23：21,229；2026-11-24：21,448；2026-11-25：21,613；2026-11-26：21,753；2026-11-27：21,864；2026-11-28：21,967；2026-11-29：22,087；2026-11-30：22,181；2026-12-01：22,339；2026-12-03：22,474；2026-12-04：22,566"><title>2026-11-16：18,266；2026-11-17：19,843；2026-11-18：20,328；2026-11-19：20,475；2026-11-20：20,668；2026-11-21：20,842；2026-11-22：21,039；2026-11-23：21,229；2026-11-24：21,448；2026-11-25：21,613；2026-11-26：21,753；2026-11-27：21,864；2026-11-28：21,967；2026-11-29：22,087；2026-11-30：22,181；2026-12-01：22,339；2026-12-03：22,474；2026-12-04：22,566</title><polyline points="4.0,20.0 8.2,14.1 12.5,12.3 16.7,11.8 20.9,11.1 25.2,10.4 29.4,9.7 33.6,9.0 37.9,8.2 42.1,7.5 46.4,7.0 50.6,6.6 54.8,6.2 59.1,5.8 63.3,5.4 67.5,4.8 71.8,4.3 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
 <td class="num"><span class="delta positive">+92</span></td><td class="num"><span class="delta positive">+702</span></td>
-<td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
-<button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
-<button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
-<tr data-repo="meta/astryx"
- data-day="279"
- data-month=""
- data-rate="3.9619081843500137"
- data-stars="34716" data-date="2026-12-04" data-week="1323"
- data-growth="0.8101751023608328"><td class="row-number"></td><td class="project"><a href="https://github.com/meta/astryx">meta/astryx</a>
-<small title="An open source design system that&#x27;s fully customizable and agent ready">An open source design system that&#x27;s fully customizable and agent ready</small></td>
-<td><span class="language"><i style="--language:#3178c6"></i>TypeScript</span></td>
-<td class="num"><span class="stars">34,716<svg class="spark" viewBox="0 0 80 24" role="img" aria-label="2026-11-17：29,972；2026-11-18：30,478；2026-11-19：30,635；2026-11-20：31,042；2026-11-21：31,403；2026-11-22：31,851；2026-11-23：32,281；2026-11-24：32,669；2026-11-25：32,920；2026-11-26：33,180；2026-11-27：33,393；2026-11-28：33,554；2026-11-29：33,719；2026-11-30：33,920；2026-12-01：34,225；2026-12-03：34,437；2026-12-04：34,716"><title>2026-11-17：29,972；2026-11-18：30,478；2026-11-19：30,635；2026-11-20：31,042；2026-11-21：31,403；2026-11-22：31,851；2026-11-23：32,281；2026-11-24：32,669；2026-11-25：32,920；2026-11-26：33,180；2026-11-27：33,393；2026-11-28：33,554；2026-11-29：33,719；2026-11-30：33,920；2026-12-01：34,225；2026-12-03：34,437；2026-12-04：34,716</title><polyline points="4.0,20.0 8.5,18.3 13.0,17.8 17.5,16.4 22.0,15.2 26.5,13.7 31.0,12.2 35.5,10.9 40.0,10.1 44.5,9.2 49.0,8.5 53.5,7.9 58.0,7.4 62.5,6.7 67.0,5.7 71.5,4.9 76.0,4.0" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></td>
-<td class="num"><span class="delta positive">+279</span></td><td class="num"><span class="delta positive">+1,323</span></td>
 <td><div class="actions"><button type="button" class="save primary" data-action="topic">加入选题库</button>
 <button type="button" class="save icon" data-action="watch" title="保留观察" aria-label="保留观察"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button>
 <button type="button" class="save icon" data-action="ignore" title="停止跟踪" aria-label="停止跟踪"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12m0-12L6 18"/></svg></button></div></td></tr>
@@ -1523,7 +1679,7 @@ function render() {
     ignore.title = stopped ? '恢复跟踪' : '停止跟踪';
     ignore.setAttribute('aria-label', ignore.title);
     if (!selected && !watched.has(row.dataset.repo) && !stopped) pending++;
-    if (!stopped && row.dataset.date === '2026-12-08') {
+    if (!stopped && row.dataset.date === '2026-12-09') {
       for (const metric of ['day', 'week']) {
         const value = Number(row.dataset[metric]);
         if (value > 0 && (!leaders[metric] || value > leaders[metric].value)) {
@@ -1539,7 +1695,7 @@ function render() {
       (view === 'ignored' && !stopped) ||
       (['tracked', 'growth'].includes(view) && stopped) ||
       (view === 'saved' && !selected) ||
-      (view === 'growth' && (row.dataset.date !== '2026-12-08' || row.dataset[key] === '')) ||
+      (view === 'growth' && (row.dataset.date !== '2026-12-09' || row.dataset[key] === '')) ||
       (languageFilter.value !== '' && row.querySelector('.language').textContent !== languageFilter.value) ||
       !text.toLowerCase().includes(query);
     row.querySelector(".row-number").textContent = row.hidden ? "" : ++matches;
